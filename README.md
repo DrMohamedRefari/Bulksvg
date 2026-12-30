@@ -2199,6 +2199,206 @@
 | fuji-apple | fuji-apple.svg |
 | gala-apple | gala-apple.svg |
 | galangal | galangal.svg |
+| police badge (andymeneely) | gameicons_andymeneely_police-badge.svg |
+| riposte (andymeneely) | gameicons_andymeneely_riposte.svg |
+| card 10 clubs (aussiesim) | gameicons_aussiesim_card-10-clubs.svg |
+| card 10 diamonds (aussiesim) | gameicons_aussiesim_card-10-diamonds.svg |
+| card 10 hearts (aussiesim) | gameicons_aussiesim_card-10-hearts.svg |
+| card 10 spades (aussiesim) | gameicons_aussiesim_card-10-spades.svg |
+| card 2 clubs (aussiesim) | gameicons_aussiesim_card-2-clubs.svg |
+| card 2 diamonds (aussiesim) | gameicons_aussiesim_card-2-diamonds.svg |
+| card 2 hearts (aussiesim) | gameicons_aussiesim_card-2-hearts.svg |
+| card 2 spades (aussiesim) | gameicons_aussiesim_card-2-spades.svg |
+| card 3 clubs (aussiesim) | gameicons_aussiesim_card-3-clubs.svg |
+| card 3 diamonds (aussiesim) | gameicons_aussiesim_card-3-diamonds.svg |
+| card 3 hearts (aussiesim) | gameicons_aussiesim_card-3-hearts.svg |
+| card 3 spades (aussiesim) | gameicons_aussiesim_card-3-spades.svg |
+| card 4 clubs (aussiesim) | gameicons_aussiesim_card-4-clubs.svg |
+| card 4 diamonds (aussiesim) | gameicons_aussiesim_card-4-diamonds.svg |
+| card 4 hearts (aussiesim) | gameicons_aussiesim_card-4-hearts.svg |
+| card 4 spades (aussiesim) | gameicons_aussiesim_card-4-spades.svg |
+| card 5 clubs (aussiesim) | gameicons_aussiesim_card-5-clubs.svg |
+| card 5 diamonds (aussiesim) | gameicons_aussiesim_card-5-diamonds.svg |
+| card 5 hearts (aussiesim) | gameicons_aussiesim_card-5-hearts.svg |
+| card 5 spades (aussiesim) | gameicons_aussiesim_card-5-spades.svg |
+| card 6 clubs (aussiesim) | gameicons_aussiesim_card-6-clubs.svg |
+| card 6 diamonds (aussiesim) | gameicons_aussiesim_card-6-diamonds.svg |
+| card 6 hearts (aussiesim) | gameicons_aussiesim_card-6-hearts.svg |
+| card 6 spades (aussiesim) | gameicons_aussiesim_card-6-spades.svg |
+| card 7 clubs (aussiesim) | gameicons_aussiesim_card-7-clubs.svg |
+| card 7 diamonds (aussiesim) | gameicons_aussiesim_card-7-diamonds.svg |
+| card 7 hearts (aussiesim) | gameicons_aussiesim_card-7-hearts.svg |
+| card 7 spades (aussiesim) | gameicons_aussiesim_card-7-spades.svg |
+| card 8 clubs (aussiesim) | gameicons_aussiesim_card-8-clubs.svg |
+| card 8 diamonds (aussiesim) | gameicons_aussiesim_card-8-diamonds.svg |
+| card 8 hearts (aussiesim) | gameicons_aussiesim_card-8-hearts.svg |
+| card 8 spades (aussiesim) | gameicons_aussiesim_card-8-spades.svg |
+| card 9 clubs (aussiesim) | gameicons_aussiesim_card-9-clubs.svg |
+| card 9 diamonds (aussiesim) | gameicons_aussiesim_card-9-diamonds.svg |
+| card 9 hearts (aussiesim) | gameicons_aussiesim_card-9-hearts.svg |
+| card 9 spades (aussiesim) | gameicons_aussiesim_card-9-spades.svg |
+| card ace clubs (aussiesim) | gameicons_aussiesim_card-ace-clubs.svg |
+| card ace diamonds (aussiesim) | gameicons_aussiesim_card-ace-diamonds.svg |
+| card ace hearts (aussiesim) | gameicons_aussiesim_card-ace-hearts.svg |
+| card ace spades (aussiesim) | gameicons_aussiesim_card-ace-spades.svg |
+| card jack clubs (aussiesim) | gameicons_aussiesim_card-jack-clubs.svg |
+| card jack diamonds (aussiesim) | gameicons_aussiesim_card-jack-diamonds.svg |
+| card jack hearts (aussiesim) | gameicons_aussiesim_card-jack-hearts.svg |
+| card jack spades (aussiesim) | gameicons_aussiesim_card-jack-spades.svg |
+| card king clubs (aussiesim) | gameicons_aussiesim_card-king-clubs.svg |
+| card king diamonds (aussiesim) | gameicons_aussiesim_card-king-diamonds.svg |
+| card king hearts (aussiesim) | gameicons_aussiesim_card-king-hearts.svg |
+| card king spades (aussiesim) | gameicons_aussiesim_card-king-spades.svg |
+| card queen clubs (aussiesim) | gameicons_aussiesim_card-queen-clubs.svg |
+| card queen diamonds (aussiesim) | gameicons_aussiesim_card-queen-diamonds.svg |
+| card queen hearts (aussiesim) | gameicons_aussiesim_card-queen-hearts.svg |
+| card queen spades (aussiesim) | gameicons_aussiesim_card-queen-spades.svg |
+| brutal helm (carl-olsen) | gameicons_carl-olsen_brutal-helm.svg |
+| crossbow (carl-olsen) | gameicons_carl-olsen_crossbow.svg |
+| flame (carl-olsen) | gameicons_carl-olsen_flame.svg |
+| mite alt (carl-olsen) | gameicons_carl-olsen_mite-alt.svg |
+| spider alt (carl-olsen) | gameicons_carl-olsen_spider-alt.svg |
+| spider face (carl-olsen) | gameicons_carl-olsen_spider-face.svg |
+| accordion (caro-asercion) | gameicons_caro-asercion_accordion.svg |
+| anteater (caro-asercion) | gameicons_caro-asercion_anteater.svg |
+| archaeopteryx fossil (caro-asercion) | gameicons_caro-asercion_archaeopteryx-fossil.svg |
+| armchair (caro-asercion) | gameicons_caro-asercion_armchair.svg |
+| artichoke (caro-asercion) | gameicons_caro-asercion_artichoke.svg |
+| astrolabe (caro-asercion) | gameicons_caro-asercion_astrolabe.svg |
+| axolotl (caro-asercion) | gameicons_caro-asercion_axolotl.svg |
+| badger (caro-asercion) | gameicons_caro-asercion_badger.svg |
+| barn owl (caro-asercion) | gameicons_caro-asercion_barn-owl.svg |
+| bassoon (caro-asercion) | gameicons_caro-asercion_bassoon.svg |
+| birch trees (caro-asercion) | gameicons_caro-asercion_birch-trees.svg |
+| blender (caro-asercion) | gameicons_caro-asercion_blender.svg |
+| boar (caro-asercion) | gameicons_caro-asercion_boar.svg |
+| boarding pass (caro-asercion) | gameicons_caro-asercion_boarding-pass.svg |
+| boba (caro-asercion) | gameicons_caro-asercion_boba.svg |
+| bok choy (caro-asercion) | gameicons_caro-asercion_bok-choy.svg |
+| bowl of rice (caro-asercion) | gameicons_caro-asercion_bowl-of-rice.svg |
+| bucket wheel excavator (caro-asercion) | gameicons_caro-asercion_bucket-wheel-excavator.svg |
+| bunny slippers (caro-asercion) | gameicons_caro-asercion_bunny-slippers.svg |
+| bus stop (caro-asercion) | gameicons_caro-asercion_bus-stop.svg |
+| canadian goose (caro-asercion) | gameicons_caro-asercion_canadian-goose.svg |
+| capybara (caro-asercion) | gameicons_caro-asercion_capybara.svg |
+| charcuterie (caro-asercion) | gameicons_caro-asercion_charcuterie.svg |
+| clarinet (caro-asercion) | gameicons_caro-asercion_clarinet.svg |
+| cloaked figure on horseback (caro-asercion) | gameicons_caro-asercion_cloaked-figure-on-horseback.svg |
+| clock tower (caro-asercion) | gameicons_caro-asercion_clock-tower.svg |
+| clothesline (caro-asercion) | gameicons_caro-asercion_clothesline.svg |
+| coinflip (caro-asercion) | gameicons_caro-asercion_coinflip.svg |
+| cootie catcher (caro-asercion) | gameicons_caro-asercion_cootie-catcher.svg |
+| deer head (caro-asercion) | gameicons_caro-asercion_deer-head.svg |
+| deer (caro-asercion) | gameicons_caro-asercion_deer.svg |
+| dodo (caro-asercion) | gameicons_caro-asercion_dodo.svg |
+| drum kit (caro-asercion) | gameicons_caro-asercion_drum-kit.svg |
+| dumpling bao (caro-asercion) | gameicons_caro-asercion_dumpling-bao.svg |
+| dumpling (caro-asercion) | gameicons_caro-asercion_dumpling.svg |
+| earbuds (caro-asercion) | gameicons_caro-asercion_earbuds.svg |
+| easel (caro-asercion) | gameicons_caro-asercion_easel.svg |
+| fox (caro-asercion) | gameicons_caro-asercion_fox.svg |
+| french horn (caro-asercion) | gameicons_caro-asercion_french-horn.svg |
+| fridge (caro-asercion) | gameicons_caro-asercion_fridge.svg |
+| froe and mallet (caro-asercion) | gameicons_caro-asercion_froe-and-mallet.svg |
+| frog mouth helm (caro-asercion) | gameicons_caro-asercion_frog-mouth-helm.svg |
+| goblin (caro-asercion) | gameicons_caro-asercion_goblin.svg |
+| grand piano (caro-asercion) | gameicons_caro-asercion_grand-piano.svg |
+| gyroscope (caro-asercion) | gameicons_caro-asercion_gyroscope.svg |
+| hedgehog (caro-asercion) | gameicons_caro-asercion_hedgehog.svg |
+| heraldic sun (caro-asercion) | gameicons_caro-asercion_heraldic-sun.svg |
+| heron (caro-asercion) | gameicons_caro-asercion_heron.svg |
+| hyena head (caro-asercion) | gameicons_caro-asercion_hyena-head.svg |
+| mason jar (caro-asercion) | gameicons_caro-asercion_mason-jar.svg |
+| medieval village 01 (caro-asercion) | gameicons_caro-asercion_medieval-village-01.svg |
+| mole (caro-asercion) | gameicons_caro-asercion_mole.svg |
+| mountain climbing (caro-asercion) | gameicons_caro-asercion_mountain-climbing.svg |
+| ophanim (caro-asercion) | gameicons_caro-asercion_ophanim.svg |
+| orrery (caro-asercion) | gameicons_caro-asercion_orrery.svg |
+| pangolin (caro-asercion) | gameicons_caro-asercion_pangolin.svg |
+| paper bag crumpled (caro-asercion) | gameicons_caro-asercion_paper-bag-crumpled.svg |
+| paper bag folded (caro-asercion) | gameicons_caro-asercion_paper-bag-folded.svg |
+| paper bag open (caro-asercion) | gameicons_caro-asercion_paper-bag-open.svg |
+| paper crane (caro-asercion) | gameicons_caro-asercion_paper-crane.svg |
+| paper frog (caro-asercion) | gameicons_caro-asercion_paper-frog.svg |
+| philosopher bust (caro-asercion) | gameicons_caro-asercion_philosopher-bust.svg |
+| pianist (caro-asercion) | gameicons_caro-asercion_pianist.svg |
+| pipe organ (caro-asercion) | gameicons_caro-asercion_pipe-organ.svg |
+| porcupine (caro-asercion) | gameicons_caro-asercion_porcupine.svg |
+| prank glasses (caro-asercion) | gameicons_caro-asercion_prank-glasses.svg |
+| pressure cooker (caro-asercion) | gameicons_caro-asercion_pressure-cooker.svg |
+| rice cooker (caro-asercion) | gameicons_caro-asercion_rice-cooker.svg |
+| ricochet (caro-asercion) | gameicons_caro-asercion_ricochet.svg |
+| rolling suitcase (caro-asercion) | gameicons_caro-asercion_rolling-suitcase.svg |
+| rotary phone (caro-asercion) | gameicons_caro-asercion_rotary-phone.svg |
+| round potion (caro-asercion) | gameicons_caro-asercion_round-potion.svg |
+| saucepan (caro-asercion) | gameicons_caro-asercion_saucepan.svg |
+| sauropod skeleton (caro-asercion) | gameicons_caro-asercion_sauropod-skeleton.svg |
+| schrodingers cat alive (caro-asercion) | gameicons_caro-asercion_schrodingers-cat-alive.svg |
+| schrodingers cat dead (caro-asercion) | gameicons_caro-asercion_schrodingers-cat-dead.svg |
+| sewing machine (caro-asercion) | gameicons_caro-asercion_sewing-machine.svg |
+| sink (caro-asercion) | gameicons_caro-asercion_sink.svg |
+| skateboarding 01 (caro-asercion) | gameicons_caro-asercion_skateboarding-01.svg |
+| skateboarding 02 (caro-asercion) | gameicons_caro-asercion_skateboarding-02.svg |
+| slot machine (caro-asercion) | gameicons_caro-asercion_slot-machine.svg |
+| sloth (caro-asercion) | gameicons_caro-asercion_sloth.svg |
+| soda bottle (caro-asercion) | gameicons_caro-asercion_soda-bottle.svg |
+| soldering iron (caro-asercion) | gameicons_caro-asercion_soldering-iron.svg |
+| spinning wheel (caro-asercion) | gameicons_caro-asercion_spinning-wheel.svg |
+| stapler heavy duty (caro-asercion) | gameicons_caro-asercion_stapler-heavy-duty.svg |
+| stapler pneumatic (caro-asercion) | gameicons_caro-asercion_stapler-pneumatic.svg |
+| stapler (caro-asercion) | gameicons_caro-asercion_stapler.svg |
+| steamroller (caro-asercion) | gameicons_caro-asercion_steamroller.svg |
+| subway pass (caro-asercion) | gameicons_caro-asercion_subway-pass.svg |
+| subway train (caro-asercion) | gameicons_caro-asercion_subway-train.svg |
+| tarot 00 the fool (caro-asercion) | gameicons_caro-asercion_tarot-00-the-fool.svg |
+| tarot 01 the magician (caro-asercion) | gameicons_caro-asercion_tarot-01-the-magician.svg |
+| tarot 02 the high priestess (caro-asercion) | gameicons_caro-asercion_tarot-02-the-high-priestess.svg |
+| tarot 03 the empress (caro-asercion) | gameicons_caro-asercion_tarot-03-the-empress.svg |
+| tarot 04 the emperor (caro-asercion) | gameicons_caro-asercion_tarot-04-the-emperor.svg |
+| tarot 05 the hierophant (caro-asercion) | gameicons_caro-asercion_tarot-05-the-hierophant.svg |
+| tarot 06 the lovers (caro-asercion) | gameicons_caro-asercion_tarot-06-the-lovers.svg |
+| tarot 07 the chariot (caro-asercion) | gameicons_caro-asercion_tarot-07-the-chariot.svg |
+| tarot 08 strength (caro-asercion) | gameicons_caro-asercion_tarot-08-strength.svg |
+| tarot 09 the hermit (caro-asercion) | gameicons_caro-asercion_tarot-09-the-hermit.svg |
+| tarot 10 wheel of fortune (caro-asercion) | gameicons_caro-asercion_tarot-10-wheel-of-fortune.svg |
+| tarot 11 justice (caro-asercion) | gameicons_caro-asercion_tarot-11-justice.svg |
+| tarot 12 the hanged man (caro-asercion) | gameicons_caro-asercion_tarot-12-the-hanged-man.svg |
+| tarot 13 death (caro-asercion) | gameicons_caro-asercion_tarot-13-death.svg |
+| tarot 14 temperance (caro-asercion) | gameicons_caro-asercion_tarot-14-temperance.svg |
+| tarot 15 the devil (caro-asercion) | gameicons_caro-asercion_tarot-15-the-devil.svg |
+| tarot 16 the tower (caro-asercion) | gameicons_caro-asercion_tarot-16-the-tower.svg |
+| tarot 17 the star (caro-asercion) | gameicons_caro-asercion_tarot-17-the-star.svg |
+| tarot 18 the moon (caro-asercion) | gameicons_caro-asercion_tarot-18-the-moon.svg |
+| tarot 19 the sun (caro-asercion) | gameicons_caro-asercion_tarot-19-the-sun.svg |
+| tarot 20 judgement (caro-asercion) | gameicons_caro-asercion_tarot-20-judgement.svg |
+| tarot 21 the world (caro-asercion) | gameicons_caro-asercion_tarot-21-the-world.svg |
+| tesla coil (caro-asercion) | gameicons_caro-asercion_tesla-coil.svg |
+| test tube held (caro-asercion) | gameicons_caro-asercion_test-tube-held.svg |
+| test tube rack (caro-asercion) | gameicons_caro-asercion_test-tube-rack.svg |
+| toothbrush (caro-asercion) | gameicons_caro-asercion_toothbrush.svg |
+| treehouse (caro-asercion) | gameicons_caro-asercion_treehouse.svg |
+| trombone (caro-asercion) | gameicons_caro-asercion_trombone.svg |
+| tuba (caro-asercion) | gameicons_caro-asercion_tuba.svg |
+| venus flytrap (caro-asercion) | gameicons_caro-asercion_venus-flytrap.svg |
+| vhs (caro-asercion) | gameicons_caro-asercion_vhs.svg |
+| warlord helmet (caro-asercion) | gameicons_caro-asercion_warlord-helmet.svg |
+| water mill (caro-asercion) | gameicons_caro-asercion_water-mill.svg |
+| willow tree (caro-asercion) | gameicons_caro-asercion_willow-tree.svg |
+| windchimes (caro-asercion) | gameicons_caro-asercion_windchimes.svg |
+| wok (caro-asercion) | gameicons_caro-asercion_wok.svg |
+| annexation (cathelineau) | gameicons_cathelineau_annexation.svg |
+| bad gnome (cathelineau) | gameicons_cathelineau_bad-gnome.svg |
+| battleship (cathelineau) | gameicons_cathelineau_battleship.svg |
+| boar ensign (cathelineau) | gameicons_cathelineau_boar-ensign.svg |
+| carnyx (cathelineau) | gameicons_cathelineau_carnyx.svg |
+| carrier (cathelineau) | gameicons_cathelineau_carrier.svg |
+| chariot (cathelineau) | gameicons_cathelineau_chariot.svg |
+| cruiser (cathelineau) | gameicons_cathelineau_cruiser.svg |
+| dread (cathelineau) | gameicons_cathelineau_dread.svg |
+| dreadnought (cathelineau) | gameicons_cathelineau_dreadnought.svg |
+| earth worm (cathelineau) | gameicons_cathelineau_earth-worm.svg |
+| flying trout (cathelineau) | gameicons_cathelineau_flying-trout.svg |
+| fomorian (cathelineau) | gameicons_cathelineau_fomorian.svg |
 | garlic-chive | garlic-chive.svg |
 | garlic | garlic.svg |
 | generic-apple | generic-apple.svg |

@@ -5999,6 +5999,206 @@
 | flake (sbed) | gameicons_sbed_flake.svg |
 | flamer (sbed) | gameicons_sbed_flamer.svg |
 | grenade (sbed) | gameicons_sbed_grenade.svg |
+| hand (sbed) | gameicons_sbed_hand.svg |
+| head shot (sbed) | gameicons_sbed_head-shot.svg |
+| health decrease (sbed) | gameicons_sbed_health-decrease.svg |
+| health increase (sbed) | gameicons_sbed_health-increase.svg |
+| health normal (sbed) | gameicons_sbed_health-normal.svg |
+| helmet (sbed) | gameicons_sbed_helmet.svg |
+| help (sbed) | gameicons_sbed_help.svg |
+| hive (sbed) | gameicons_sbed_hive.svg |
+| hot surface (sbed) | gameicons_sbed_hot-surface.svg |
+| jet pack (sbed) | gameicons_sbed_jet-pack.svg |
+| kevlar (sbed) | gameicons_sbed_kevlar.svg |
+| key (sbed) | gameicons_sbed_key.svg |
+| laser gun (sbed) | gameicons_sbed_laser-gun.svg |
+| lava (sbed) | gameicons_sbed_lava.svg |
+| level four advanced (sbed) | gameicons_sbed_level-four-advanced.svg |
+| level four (sbed) | gameicons_sbed_level-four.svg |
+| level three advanced (sbed) | gameicons_sbed_level-three-advanced.svg |
+| level three (sbed) | gameicons_sbed_level-three.svg |
+| level two advanced (sbed) | gameicons_sbed_level-two-advanced.svg |
+| level two (sbed) | gameicons_sbed_level-two.svg |
+| lucifer cannon (sbed) | gameicons_sbed_lucifer-cannon.svg |
+| mass driver (sbed) | gameicons_sbed_mass-driver.svg |
+| medical pack alt (sbed) | gameicons_sbed_medical-pack-alt.svg |
+| medical pack (sbed) | gameicons_sbed_medical-pack.svg |
+| nodular (sbed) | gameicons_sbed_nodular.svg |
+| nuclear (sbed) | gameicons_sbed_nuclear.svg |
+| overkill (sbed) | gameicons_sbed_overkill.svg |
+| overmind (sbed) | gameicons_sbed_overmind.svg |
+| poison cloud (sbed) | gameicons_sbed_poison-cloud.svg |
+| poison (sbed) | gameicons_sbed_poison.svg |
+| pounce (sbed) | gameicons_sbed_pounce.svg |
+| pulse (sbed) | gameicons_sbed_pulse.svg |
+| reactor (sbed) | gameicons_sbed_reactor.svg |
+| regeneration (sbed) | gameicons_sbed_regeneration.svg |
+| revolt (sbed) | gameicons_sbed_revolt.svg |
+| rifle (sbed) | gameicons_sbed_rifle.svg |
+| select (sbed) | gameicons_sbed_select.svg |
+| shield (sbed) | gameicons_sbed_shield.svg |
+| shotgun (sbed) | gameicons_sbed_shotgun.svg |
+| slow blob (sbed) | gameicons_sbed_slow-blob.svg |
+| snorkel (sbed) | gameicons_sbed_snorkel.svg |
+| spawn node (sbed) | gameicons_sbed_spawn-node.svg |
+| spikeball (sbed) | gameicons_sbed_spikeball.svg |
+| spikes full (sbed) | gameicons_sbed_spikes-full.svg |
+| spikes half (sbed) | gameicons_sbed_spikes-half.svg |
+| spikes init (sbed) | gameicons_sbed_spikes-init.svg |
+| spikes (sbed) | gameicons_sbed_spikes.svg |
+| splash (sbed) | gameicons_sbed_splash.svg |
+| suicide (sbed) | gameicons_sbed_suicide.svg |
+| syringe (sbed) | gameicons_sbed_syringe.svg |
+| target laser (sbed) | gameicons_sbed_target-laser.svg |
+| targeted (sbed) | gameicons_sbed_targeted.svg |
+| telefrag (sbed) | gameicons_sbed_telefrag.svg |
+| tesla (sbed) | gameicons_sbed_tesla.svg |
+| tombstone (sbed) | gameicons_sbed_tombstone.svg |
+| trample (sbed) | gameicons_sbed_trample.svg |
+| trigger hurt (sbed) | gameicons_sbed_trigger-hurt.svg |
+| turret (sbed) | gameicons_sbed_turret.svg |
+| unplugged (sbed) | gameicons_sbed_unplugged.svg |
+| usable (sbed) | gameicons_sbed_usable.svg |
+| vial (sbed) | gameicons_sbed_vial.svg |
+| water drop (sbed) | gameicons_sbed_water-drop.svg |
+| weight crush (sbed) | gameicons_sbed_weight-crush.svg |
+| wrench (sbed) | gameicons_sbed_wrench.svg |
+| acid shield (seregacthtuf) | gameicons_seregacthtuf_acid-shield.svg |
+| armor blueprint (seregacthtuf) | gameicons_seregacthtuf_armor-blueprint.svg |
+| pouch with beads (seregacthtuf) | gameicons_seregacthtuf_pouch-with-beads.svg |
+| sake bottle (seregacthtuf) | gameicons_seregacthtuf_sake-bottle.svg |
+| thought bubble (seregacthtuf) | gameicons_seregacthtuf_thought-bubble.svg |
+| achievement (skoll) | gameicons_skoll_achievement.svg |
+| air force (skoll) | gameicons_skoll_air-force.svg |
+| airplane (skoll) | gameicons_skoll_airplane.svg |
+| ak47 (skoll) | gameicons_skoll_ak47.svg |
+| ak47u (skoll) | gameicons_skoll_ak47u.svg |
+| allied star (skoll) | gameicons_skoll_allied-star.svg |
+| amethyst (skoll) | gameicons_skoll_amethyst.svg |
+| amputation (skoll) | gameicons_skoll_amputation.svg |
+| apc (skoll) | gameicons_skoll_apc.svg |
+| atom (skoll) | gameicons_skoll_atom.svg |
+| balaclava (skoll) | gameicons_skoll_balaclava.svg |
+| balkenkreuz (skoll) | gameicons_skoll_balkenkreuz.svg |
+| ballista (skoll) | gameicons_skoll_ballista.svg |
+| bat (skoll) | gameicons_skoll_bat.svg |
+| baton (skoll) | gameicons_skoll_baton.svg |
+| bayonet (skoll) | gameicons_skoll_bayonet.svg |
+| big diamond ring (skoll) | gameicons_skoll_big-diamond-ring.svg |
+| blood (skoll) | gameicons_skoll_blood.svg |
+| bowie knife (skoll) | gameicons_skoll_bowie-knife.svg |
+| box trap (skoll) | gameicons_skoll_box-trap.svg |
+| bracers (skoll) | gameicons_skoll_bracers.svg |
+| breaking chain (skoll) | gameicons_skoll_breaking-chain.svg |
+| brodie helmet (skoll) | gameicons_skoll_brodie-helmet.svg |
+| bullseye (skoll) | gameicons_skoll_bullseye.svg |
+| bundle grenade (skoll) | gameicons_skoll_bundle-grenade.svg |
+| burning skull (skoll) | gameicons_skoll_burning-skull.svg |
+| butterfly knife (skoll) | gameicons_skoll_butterfly-knife.svg |
+| c96 (skoll) | gameicons_skoll_c96.svg |
+| carpet bombing (skoll) | gameicons_skoll_carpet-bombing.svg |
+| cement shoes (skoll) | gameicons_skoll_cement-shoes.svg |
+| chess bishop (skoll) | gameicons_skoll_chess-bishop.svg |
+| chess king (skoll) | gameicons_skoll_chess-king.svg |
+| chess knight (skoll) | gameicons_skoll_chess-knight.svg |
+| chess pawn (skoll) | gameicons_skoll_chess-pawn.svg |
+| chess queen (skoll) | gameicons_skoll_chess-queen.svg |
+| chess rook (skoll) | gameicons_skoll_chess-rook.svg |
+| click (skoll) | gameicons_skoll_click.svg |
+| clubs (skoll) | gameicons_skoll_clubs.svg |
+| cobra (skoll) | gameicons_skoll_cobra.svg |
+| colt m1911 (skoll) | gameicons_skoll_colt-m1911.svg |
+| combination lock (skoll) | gameicons_skoll_combination-lock.svg |
+| console controller (skoll) | gameicons_skoll_console-controller.svg |
+| crescent blade (skoll) | gameicons_skoll_crescent-blade.svg |
+| cultist (skoll) | gameicons_skoll_cultist.svg |
+| cz skorpion (skoll) | gameicons_skoll_cz-skorpion.svg |
+| d10 (skoll) | gameicons_skoll_d10.svg |
+| d12 (skoll) | gameicons_skoll_d12.svg |
+| d4 (skoll) | gameicons_skoll_d4.svg |
+| desert eagle (skoll) | gameicons_skoll_desert-eagle.svg |
+| diamonds (skoll) | gameicons_skoll_diamonds.svg |
+| divided square (skoll) | gameicons_skoll_divided-square.svg |
+| donkey (skoll) | gameicons_skoll_donkey.svg |
+| dress (skoll) | gameicons_skoll_dress.svg |
+| drop weapon (skoll) | gameicons_skoll_drop-weapon.svg |
+| evil eyes (skoll) | gameicons_skoll_evil-eyes.svg |
+| f1 car (skoll) | gameicons_skoll_f1-car.svg |
+| famas (skoll) | gameicons_skoll_famas.svg |
+| fangs (skoll) | gameicons_skoll_fangs.svg |
+| fat (skoll) | gameicons_skoll_fat.svg |
+| fetus (skoll) | gameicons_skoll_fetus.svg |
+| fist (skoll) | gameicons_skoll_fist.svg |
+| flatbed covered (skoll) | gameicons_skoll_flatbed-covered.svg |
+| flatbed (skoll) | gameicons_skoll_flatbed.svg |
+| fn fal (skoll) | gameicons_skoll_fn-fal.svg |
+| footsteps (skoll) | gameicons_skoll_footsteps.svg |
+| fruit bowl (skoll) | gameicons_skoll_fruit-bowl.svg |
+| gas mask (skoll) | gameicons_skoll_gas-mask.svg |
+| gladius (skoll) | gameicons_skoll_gladius.svg |
+| glider (skoll) | gameicons_skoll_glider.svg |
+| glock (skoll) | gameicons_skoll_glock.svg |
+| goat (skoll) | gameicons_skoll_goat.svg |
+| halt (skoll) | gameicons_skoll_halt.svg |
+| ham shank (skoll) | gameicons_skoll_ham-shank.svg |
+| hang glider (skoll) | gameicons_skoll_hang-glider.svg |
+| hasty grave (skoll) | gameicons_skoll_hasty-grave.svg |
+| headshot (skoll) | gameicons_skoll_headshot.svg |
+| hearing disabled (skoll) | gameicons_skoll_hearing-disabled.svg |
+| hearts (skoll) | gameicons_skoll_hearts.svg |
+| hexes (skoll) | gameicons_skoll_hexes.svg |
+| inverted dice 1 (skoll) | gameicons_skoll_inverted-dice-1.svg |
+| inverted dice 2 (skoll) | gameicons_skoll_inverted-dice-2.svg |
+| inverted dice 3 (skoll) | gameicons_skoll_inverted-dice-3.svg |
+| inverted dice 4 (skoll) | gameicons_skoll_inverted-dice-4.svg |
+| inverted dice 5 (skoll) | gameicons_skoll_inverted-dice-5.svg |
+| inverted dice 6 (skoll) | gameicons_skoll_inverted-dice-6.svg |
+| iron cross (skoll) | gameicons_skoll_iron-cross.svg |
+| jeep (skoll) | gameicons_skoll_jeep.svg |
+| joint (skoll) | gameicons_skoll_joint.svg |
+| kevlar vest (skoll) | gameicons_skoll_kevlar-vest.svg |
+| knockout (skoll) | gameicons_skoll_knockout.svg |
+| laser burst (skoll) | gameicons_skoll_laser-burst.svg |
+| lee enfield (skoll) | gameicons_skoll_lee-enfield.svg |
+| logging (skoll) | gameicons_skoll_logging.svg |
+| long legged spider (skoll) | gameicons_skoll_long-legged-spider.svg |
+| luger (skoll) | gameicons_skoll_luger.svg |
+| m3 grease gun (skoll) | gameicons_skoll_m3-grease-gun.svg |
+| mac 10 (skoll) | gameicons_skoll_mac-10.svg |
+| machine gun (skoll) | gameicons_skoll_machine-gun.svg |
+| minefield (skoll) | gameicons_skoll_minefield.svg |
+| molecule (skoll) | gameicons_skoll_molecule.svg |
+| mounted knight (skoll) | gameicons_skoll_mounted-knight.svg |
+| mp 40 (skoll) | gameicons_skoll_mp-40.svg |
+| mp5 (skoll) | gameicons_skoll_mp5.svg |
+| mp5k (skoll) | gameicons_skoll_mp5k.svg |
+| musket (skoll) | gameicons_skoll_musket.svg |
+| nuclear bomb (skoll) | gameicons_skoll_nuclear-bomb.svg |
+| oil drum (skoll) | gameicons_skoll_oil-drum.svg |
+| open chest (skoll) | gameicons_skoll_open-chest.svg |
+| open palm (skoll) | gameicons_skoll_open-palm.svg |
+| open treasure chest (skoll) | gameicons_skoll_open-treasure-chest.svg |
+| orbit (skoll) | gameicons_skoll_orbit.svg |
+| p90 (skoll) | gameicons_skoll_p90.svg |
+| pauldrons (skoll) | gameicons_skoll_pauldrons.svg |
+| pc (skoll) | gameicons_skoll_pc.svg |
+| pegasus (skoll) | gameicons_skoll_pegasus.svg |
+| pentacle (skoll) | gameicons_skoll_pentacle.svg |
+| pestle mortar (skoll) | gameicons_skoll_pestle-mortar.svg |
+| pickelhaube (skoll) | gameicons_skoll_pickelhaube.svg |
+| pig (skoll) | gameicons_skoll_pig.svg |
+| platform (skoll) | gameicons_skoll_platform.svg |
+| pocket watch (skoll) | gameicons_skoll_pocket-watch.svg |
+| pteruges (skoll) | gameicons_skoll_pteruges.svg |
+| race car (skoll) | gameicons_skoll_race-car.svg |
+| raise skeleton (skoll) | gameicons_skoll_raise-skeleton.svg |
+| raise zombie (skoll) | gameicons_skoll_raise-zombie.svg |
+| rank 1 (skoll) | gameicons_skoll_rank-1.svg |
+| rank 2 (skoll) | gameicons_skoll_rank-2.svg |
+| rank 3 (skoll) | gameicons_skoll_rank-3.svg |
+| read (skoll) | gameicons_skoll_read.svg |
+| retro controller (skoll) | gameicons_skoll_retro-controller.svg |
+| revolver (skoll) | gameicons_skoll_revolver.svg |
 | garlic-chive | garlic-chive.svg |
 | garlic | garlic.svg |
 | generic-apple | generic-apple.svg |

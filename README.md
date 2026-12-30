@@ -2399,6 +2399,206 @@
 | earth worm (cathelineau) | gameicons_cathelineau_earth-worm.svg |
 | flying trout (cathelineau) | gameicons_cathelineau_flying-trout.svg |
 | fomorian (cathelineau) | gameicons_cathelineau_fomorian.svg |
+| great war tank (cathelineau) | gameicons_cathelineau_great-war-tank.svg |
+| holy oak (cathelineau) | gameicons_cathelineau_holy-oak.svg |
+| iron hulled warship (cathelineau) | gameicons_cathelineau_iron-hulled-warship.svg |
+| medusa head (cathelineau) | gameicons_cathelineau_medusa-head.svg |
+| nun face (cathelineau) | gameicons_cathelineau_nun-face.svg |
+| occupy (cathelineau) | gameicons_cathelineau_occupy.svg |
+| old king (cathelineau) | gameicons_cathelineau_old-king.svg |
+| oppidum (cathelineau) | gameicons_cathelineau_oppidum.svg |
+| polar bear (cathelineau) | gameicons_cathelineau_polar-bear.svg |
+| swordman (cathelineau) | gameicons_cathelineau_swordman.svg |
+| swordwoman (cathelineau) | gameicons_cathelineau_swordwoman.svg |
+| torc (cathelineau) | gameicons_cathelineau_torc.svg |
+| transparent slime (cathelineau) | gameicons_cathelineau_transparent-slime.svg |
+| tree face (cathelineau) | gameicons_cathelineau_tree-face.svg |
+| tumulus (cathelineau) | gameicons_cathelineau_tumulus.svg |
+| witch face (cathelineau) | gameicons_cathelineau_witch-face.svg |
+| broken arrow (catsu) | gameicons_catsu_broken-arrow.svg |
+| acrobatic (darkzaitzev) | gameicons_darkzaitzev_acrobatic.svg |
+| apothecary (darkzaitzev) | gameicons_darkzaitzev_apothecary.svg |
+| big gear (darkzaitzev) | gameicons_darkzaitzev_big-gear.svg |
+| catch (darkzaitzev) | gameicons_darkzaitzev_catch.svg |
+| cauldron (darkzaitzev) | gameicons_darkzaitzev_cauldron.svg |
+| chameleon glyph (darkzaitzev) | gameicons_darkzaitzev_chameleon-glyph.svg |
+| death juice (darkzaitzev) | gameicons_darkzaitzev_death-juice.svg |
+| distraction (darkzaitzev) | gameicons_darkzaitzev_distraction.svg |
+| fish cooked (darkzaitzev) | gameicons_darkzaitzev_fish-cooked.svg |
+| flying shuriken (darkzaitzev) | gameicons_darkzaitzev_flying-shuriken.svg |
+| fried fish (darkzaitzev) | gameicons_darkzaitzev_fried-fish.svg |
+| hooded assassin (darkzaitzev) | gameicons_darkzaitzev_hooded-assassin.svg |
+| hooded figure (darkzaitzev) | gameicons_darkzaitzev_hooded-figure.svg |
+| kusarigama (darkzaitzev) | gameicons_darkzaitzev_kusarigama.svg |
+| ninja head (darkzaitzev) | gameicons_darkzaitzev_ninja-head.svg |
+| ninja heroic stance (darkzaitzev) | gameicons_darkzaitzev_ninja-heroic-stance.svg |
+| north star shuriken (darkzaitzev) | gameicons_darkzaitzev_north-star-shuriken.svg |
+| on sight (darkzaitzev) | gameicons_darkzaitzev_on-sight.svg |
+| plants and animals (darkzaitzev) | gameicons_darkzaitzev_plants-and-animals.svg |
+| ram (darkzaitzev) | gameicons_darkzaitzev_ram.svg |
+| revolt (darkzaitzev) | gameicons_darkzaitzev_revolt.svg |
+| robber hand (darkzaitzev) | gameicons_darkzaitzev_robber-hand.svg |
+| running ninja (darkzaitzev) | gameicons_darkzaitzev_running-ninja.svg |
+| severed hand (darkzaitzev) | gameicons_darkzaitzev_severed-hand.svg |
+| sharp shuriken (darkzaitzev) | gameicons_darkzaitzev_sharp-shuriken.svg |
+| shuriken (darkzaitzev) | gameicons_darkzaitzev_shuriken.svg |
+| skull sabertooth (darkzaitzev) | gameicons_darkzaitzev_skull-sabertooth.svg |
+| smoke bomb (darkzaitzev) | gameicons_darkzaitzev_smoke-bomb.svg |
+| star shuriken (darkzaitzev) | gameicons_darkzaitzev_star-shuriken.svg |
+| tabi boot (darkzaitzev) | gameicons_darkzaitzev_tabi-boot.svg |
+| three pointed shuriken (darkzaitzev) | gameicons_darkzaitzev_three-pointed-shuriken.svg |
+| whirlpool shuriken (darkzaitzev) | gameicons_darkzaitzev_whirlpool-shuriken.svg |
+| 3d glasses (delapouite) | gameicons_delapouite_3d-glasses.svg |
+| 3d hammer (delapouite) | gameicons_delapouite_3d-hammer.svg |
+| 3d meeple (delapouite) | gameicons_delapouite_3d-meeple.svg |
+| 3d stairs (delapouite) | gameicons_delapouite_3d-stairs.svg |
+| abacus (delapouite) | gameicons_delapouite_abacus.svg |
+| abbot meeple (delapouite) | gameicons_delapouite_abbot-meeple.svg |
+| abdominal armor (delapouite) | gameicons_delapouite_abdominal-armor.svg |
+| achilles heel (delapouite) | gameicons_delapouite_achilles-heel.svg |
+| acoustic megaphone (delapouite) | gameicons_delapouite_acoustic-megaphone.svg |
+| aero bike (delapouite) | gameicons_delapouite_aero-bike.svg |
+| africa (delapouite) | gameicons_delapouite_africa.svg |
+| agave (delapouite) | gameicons_delapouite_agave.svg |
+| ages (delapouite) | gameicons_delapouite_ages.svg |
+| air balloon (delapouite) | gameicons_delapouite_air-balloon.svg |
+| air man (delapouite) | gameicons_delapouite_air-man.svg |
+| airplane arrival (delapouite) | gameicons_delapouite_airplane-arrival.svg |
+| airplane departure (delapouite) | gameicons_delapouite_airplane-departure.svg |
+| airtight hatch (delapouite) | gameicons_delapouite_airtight-hatch.svg |
+| akhet (delapouite) | gameicons_delapouite_akhet.svg |
+| alarm clock (delapouite) | gameicons_delapouite_alarm-clock.svg |
+| algae (delapouite) | gameicons_delapouite_algae.svg |
+| algeria (delapouite) | gameicons_delapouite_algeria.svg |
+| alien bug (delapouite) | gameicons_delapouite_alien-bug.svg |
+| alien egg (delapouite) | gameicons_delapouite_alien-egg.svg |
+| all seeing eye (delapouite) | gameicons_delapouite_all-seeing-eye.svg |
+| almond (delapouite) | gameicons_delapouite_almond.svg |
+| amber mosquito (delapouite) | gameicons_delapouite_amber-mosquito.svg |
+| ambulance (delapouite) | gameicons_delapouite_ambulance.svg |
+| american football ball (delapouite) | gameicons_delapouite_american-football-ball.svg |
+| american football helmet (delapouite) | gameicons_delapouite_american-football-helmet.svg |
+| american football player (delapouite) | gameicons_delapouite_american-football-player.svg |
+| american shield (delapouite) | gameicons_delapouite_american-shield.svg |
+| amphora (delapouite) | gameicons_delapouite_amphora.svg |
+| ample dress (delapouite) | gameicons_delapouite_ample-dress.svg |
+| anarchy (delapouite) | gameicons_delapouite_anarchy.svg |
+| ancient columns (delapouite) | gameicons_delapouite_ancient-columns.svg |
+| ancient ruins (delapouite) | gameicons_delapouite_ancient-ruins.svg |
+| ancient screw (delapouite) | gameicons_delapouite_ancient-screw.svg |
+| ancient sword (delapouite) | gameicons_delapouite_ancient-sword.svg |
+| angola (delapouite) | gameicons_delapouite_angola.svg |
+| angry eyes (delapouite) | gameicons_delapouite_angry-eyes.svg |
+| animal hide (delapouite) | gameicons_delapouite_animal-hide.svg |
+| ant (delapouite) | gameicons_delapouite_ant.svg |
+| antarctica (delapouite) | gameicons_delapouite_antarctica.svg |
+| antibody (delapouite) | gameicons_delapouite_antibody.svg |
+| anticlockwise rotation (delapouite) | gameicons_delapouite_anticlockwise-rotation.svg |
+| ants (delapouite) | gameicons_delapouite_ants.svg |
+| anubis (delapouite) | gameicons_delapouite_anubis.svg |
+| apollo capsule (delapouite) | gameicons_delapouite_apollo-capsule.svg |
+| apple core (delapouite) | gameicons_delapouite_apple-core.svg |
+| aquarium (delapouite) | gameicons_delapouite_aquarium.svg |
+| aquarius (delapouite) | gameicons_delapouite_aquarius.svg |
+| aqueduct (delapouite) | gameicons_delapouite_aqueduct.svg |
+| arabic door (delapouite) | gameicons_delapouite_arabic-door.svg |
+| arc triomphe (delapouite) | gameicons_delapouite_arc-triomphe.svg |
+| arch bridge (delapouite) | gameicons_delapouite_arch-bridge.svg |
+| archer (delapouite) | gameicons_delapouite_archer.svg |
+| archive register (delapouite) | gameicons_delapouite_archive-register.svg |
+| archive research (delapouite) | gameicons_delapouite_archive-research.svg |
+| aries (delapouite) | gameicons_delapouite_aries.svg |
+| arm bandage (delapouite) | gameicons_delapouite_arm-bandage.svg |
+| arm sling (delapouite) | gameicons_delapouite_arm-sling.svg |
+| arm (delapouite) | gameicons_delapouite_arm.svg |
+| armadillo (delapouite) | gameicons_delapouite_armadillo.svg |
+| armor cuisses (delapouite) | gameicons_delapouite_armor-cuisses.svg |
+| armor downgrade (delapouite) | gameicons_delapouite_armor-downgrade.svg |
+| armor punch (delapouite) | gameicons_delapouite_armor-punch.svg |
+| armor upgrade (delapouite) | gameicons_delapouite_armor-upgrade.svg |
+| armored boomerang (delapouite) | gameicons_delapouite_armored-boomerang.svg |
+| arrest (delapouite) | gameicons_delapouite_arrest.svg |
+| arrow cursor (delapouite) | gameicons_delapouite_arrow-cursor.svg |
+| arrow wings (delapouite) | gameicons_delapouite_arrow-wings.svg |
+| ascending block (delapouite) | gameicons_delapouite_ascending-block.svg |
+| asian lantern (delapouite) | gameicons_delapouite_asian-lantern.svg |
+| asparagus (delapouite) | gameicons_delapouite_asparagus.svg |
+| aspergillum (delapouite) | gameicons_delapouite_aspergillum.svg |
+| asteroid (delapouite) | gameicons_delapouite_asteroid.svg |
+| astronaut helmet (delapouite) | gameicons_delapouite_astronaut-helmet.svg |
+| atlas (delapouite) | gameicons_delapouite_atlas.svg |
+| atom core (delapouite) | gameicons_delapouite_atom-core.svg |
+| attached shield (delapouite) | gameicons_delapouite_attached-shield.svg |
+| attack gauge (delapouite) | gameicons_delapouite_attack-gauge.svg |
+| audio cassette (delapouite) | gameicons_delapouite_audio-cassette.svg |
+| australia (delapouite) | gameicons_delapouite_australia.svg |
+| avocado (delapouite) | gameicons_delapouite_avocado.svg |
+| avoidance (delapouite) | gameicons_delapouite_avoidance.svg |
+| axe in log (delapouite) | gameicons_delapouite_axe-in-log.svg |
+| axe sword (delapouite) | gameicons_delapouite_axe-sword.svg |
+| aztec calendar sun (delapouite) | gameicons_delapouite_aztec-calendar-sun.svg |
+| azul flake (delapouite) | gameicons_delapouite_azul-flake.svg |
+| baby bottle (delapouite) | gameicons_delapouite_baby-bottle.svg |
+| baby face (delapouite) | gameicons_delapouite_baby-face.svg |
+| babyfoot players (delapouite) | gameicons_delapouite_babyfoot-players.svg |
+| backgammon (delapouite) | gameicons_delapouite_backgammon.svg |
+| backpack (delapouite) | gameicons_delapouite_backpack.svg |
+| backward time (delapouite) | gameicons_delapouite_backward-time.svg |
+| bacon (delapouite) | gameicons_delapouite_bacon.svg |
+| bad breath (delapouite) | gameicons_delapouite_bad-breath.svg |
+| bagpipes (delapouite) | gameicons_delapouite_bagpipes.svg |
+| ball pyramid (delapouite) | gameicons_delapouite_ball-pyramid.svg |
+| ballerina shoes (delapouite) | gameicons_delapouite_ballerina-shoes.svg |
+| balloon dog (delapouite) | gameicons_delapouite_balloon-dog.svg |
+| bamboo fountain (delapouite) | gameicons_delapouite_bamboo-fountain.svg |
+| bamboo (delapouite) | gameicons_delapouite_bamboo.svg |
+| banana bunch (delapouite) | gameicons_delapouite_banana-bunch.svg |
+| banana peel (delapouite) | gameicons_delapouite_banana-peel.svg |
+| banana peeled (delapouite) | gameicons_delapouite_banana-peeled.svg |
+| banana (delapouite) | gameicons_delapouite_banana.svg |
+| bandana (delapouite) | gameicons_delapouite_bandana.svg |
+| bandit (delapouite) | gameicons_delapouite_bandit.svg |
+| banging gavel (delapouite) | gameicons_delapouite_banging-gavel.svg |
+| banjo (delapouite) | gameicons_delapouite_banjo.svg |
+| bank (delapouite) | gameicons_delapouite_bank.svg |
+| banknote (delapouite) | gameicons_delapouite_banknote.svg |
+| baobab (delapouite) | gameicons_delapouite_baobab.svg |
+| bar stool (delapouite) | gameicons_delapouite_bar-stool.svg |
+| barbarian (delapouite) | gameicons_delapouite_barbarian.svg |
+| barbecue (delapouite) | gameicons_delapouite_barbecue.svg |
+| barn (delapouite) | gameicons_delapouite_barn.svg |
+| barracks tent (delapouite) | gameicons_delapouite_barracks-tent.svg |
+| barracks (delapouite) | gameicons_delapouite_barracks.svg |
+| barrel leak (delapouite) | gameicons_delapouite_barrel-leak.svg |
+| barrel (delapouite) | gameicons_delapouite_barrel.svg |
+| barricade (delapouite) | gameicons_delapouite_barricade.svg |
+| barrier (delapouite) | gameicons_delapouite_barrier.svg |
+| base dome (delapouite) | gameicons_delapouite_base-dome.svg |
+| baseball bat (delapouite) | gameicons_delapouite_baseball-bat.svg |
+| baseball glove (delapouite) | gameicons_delapouite_baseball-glove.svg |
+| basket (delapouite) | gameicons_delapouite_basket.svg |
+| basketball ball (delapouite) | gameicons_delapouite_basketball-ball.svg |
+| basketball basket (delapouite) | gameicons_delapouite_basketball-basket.svg |
+| basketball jersey (delapouite) | gameicons_delapouite_basketball-jersey.svg |
+| basset hound head (delapouite) | gameicons_delapouite_basset-hound-head.svg |
+| bastet (delapouite) | gameicons_delapouite_bastet.svg |
+| bat leth (delapouite) | gameicons_delapouite_bat-leth.svg |
+| bat mask (delapouite) | gameicons_delapouite_bat-mask.svg |
+| bat (delapouite) | gameicons_delapouite_bat.svg |
+| bathtub (delapouite) | gameicons_delapouite_bathtub.svg |
+| battle mech (delapouite) | gameicons_delapouite_battle-mech.svg |
+| beach bag (delapouite) | gameicons_delapouite_beach-bag.svg |
+| beach ball (delapouite) | gameicons_delapouite_beach-ball.svg |
+| beach bucket (delapouite) | gameicons_delapouite_beach-bucket.svg |
+| beam satellite (delapouite) | gameicons_delapouite_beam-satellite.svg |
+| bear head (delapouite) | gameicons_delapouite_bear-head.svg |
+| beaver (delapouite) | gameicons_delapouite_beaver.svg |
+| bed lamp (delapouite) | gameicons_delapouite_bed-lamp.svg |
+| bed (delapouite) | gameicons_delapouite_bed.svg |
+| beehive (delapouite) | gameicons_delapouite_beehive.svg |
+| beer bottle (delapouite) | gameicons_delapouite_beer-bottle.svg |
+| beer horn (delapouite) | gameicons_delapouite_beer-horn.svg |
+| beet (delapouite) | gameicons_delapouite_beet.svg |
 | garlic-chive | garlic-chive.svg |
 | garlic | garlic.svg |
 | generic-apple | generic-apple.svg |

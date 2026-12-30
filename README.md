@@ -4599,6 +4599,206 @@
 | biohazard (lorc) | gameicons_lorc_biohazard.svg |
 | bird claw (lorc) | gameicons_lorc_bird-claw.svg |
 | bird limb (lorc) | gameicons_lorc_bird-limb.svg |
+| bird mask (lorc) | gameicons_lorc_bird-mask.svg |
+| bird twitter (lorc) | gameicons_lorc_bird-twitter.svg |
+| black bar (lorc) | gameicons_lorc_black-bar.svg |
+| black flag (lorc) | gameicons_lorc_black-flag.svg |
+| black hand shield (lorc) | gameicons_lorc_black-hand-shield.svg |
+| black hole bolas (lorc) | gameicons_lorc_black-hole-bolas.svg |
+| blackball (lorc) | gameicons_lorc_blackball.svg |
+| blackcurrant (lorc) | gameicons_lorc_blackcurrant.svg |
+| blade bite (lorc) | gameicons_lorc_blade-bite.svg |
+| blade drag (lorc) | gameicons_lorc_blade-drag.svg |
+| blade fall (lorc) | gameicons_lorc_blade-fall.svg |
+| bleeding eye (lorc) | gameicons_lorc_bleeding-eye.svg |
+| bleeding heart (lorc) | gameicons_lorc_bleeding-heart.svg |
+| bleeding wound (lorc) | gameicons_lorc_bleeding-wound.svg |
+| bloody stash (lorc) | gameicons_lorc_bloody-stash.svg |
+| bloody sword (lorc) | gameicons_lorc_bloody-sword.svg |
+| blunderbuss (lorc) | gameicons_lorc_blunderbuss.svg |
+| boar tusks (lorc) | gameicons_lorc_boar-tusks.svg |
+| body swapping (lorc) | gameicons_lorc_body-swapping.svg |
+| boiling bubbles (lorc) | gameicons_lorc_boiling-bubbles.svg |
+| bolas (lorc) | gameicons_lorc_bolas.svg |
+| bolt eye (lorc) | gameicons_lorc_bolt-eye.svg |
+| bolt saw (lorc) | gameicons_lorc_bolt-saw.svg |
+| bolt shield (lorc) | gameicons_lorc_bolt-shield.svg |
+| bolter gun (lorc) | gameicons_lorc_bolter-gun.svg |
+| bombing run (lorc) | gameicons_lorc_bombing-run.svg |
+| bone gnawer (lorc) | gameicons_lorc_bone-gnawer.svg |
+| bone knife (lorc) | gameicons_lorc_bone-knife.svg |
+| book aura (lorc) | gameicons_lorc_book-aura.svg |
+| book cover (lorc) | gameicons_lorc_book-cover.svg |
+| book storm (lorc) | gameicons_lorc_book-storm.svg |
+| bookmark (lorc) | gameicons_lorc_bookmark.svg |
+| bookmarklet (lorc) | gameicons_lorc_bookmarklet.svg |
+| boomerang sun (lorc) | gameicons_lorc_boomerang-sun.svg |
+| boot kick (lorc) | gameicons_lorc_boot-kick.svg |
+| boot prints (lorc) | gameicons_lorc_boot-prints.svg |
+| boot stomp (lorc) | gameicons_lorc_boot-stomp.svg |
+| boots (lorc) | gameicons_lorc_boots.svg |
+| bordered shield (lorc) | gameicons_lorc_bordered-shield.svg |
+| bottle vapors (lorc) | gameicons_lorc_bottle-vapors.svg |
+| bottled bolt (lorc) | gameicons_lorc_bottled-bolt.svg |
+| bottom right 3d arrow (lorc) | gameicons_lorc_bottom-right-3d-arrow.svg |
+| bouncing sword (lorc) | gameicons_lorc_bouncing-sword.svg |
+| bowie knife (lorc) | gameicons_lorc_bowie-knife.svg |
+| bowl spiral (lorc) | gameicons_lorc_bowl-spiral.svg |
+| bowling propulsion (lorc) | gameicons_lorc_bowling-propulsion.svg |
+| bowman (lorc) | gameicons_lorc_bowman.svg |
+| boxing glove surprise (lorc) | gameicons_lorc_boxing-glove-surprise.svg |
+| boxing glove (lorc) | gameicons_lorc_boxing-glove.svg |
+| brain freeze (lorc) | gameicons_lorc_brain-freeze.svg |
+| brain stem (lorc) | gameicons_lorc_brain-stem.svg |
+| brain (lorc) | gameicons_lorc_brain.svg |
+| brainstorm (lorc) | gameicons_lorc_brainstorm.svg |
+| branch arrow (lorc) | gameicons_lorc_branch-arrow.svg |
+| brandy bottle (lorc) | gameicons_lorc_brandy-bottle.svg |
+| brass eye (lorc) | gameicons_lorc_brass-eye.svg |
+| breastplate (lorc) | gameicons_lorc_breastplate.svg |
+| bridge (lorc) | gameicons_lorc_bridge.svg |
+| bright explosion (lorc) | gameicons_lorc_bright-explosion.svg |
+| broad dagger (lorc) | gameicons_lorc_broad-dagger.svg |
+| broadhead arrow (lorc) | gameicons_lorc_broadhead-arrow.svg |
+| broadsword (lorc) | gameicons_lorc_broadsword.svg |
+| broken bone (lorc) | gameicons_lorc_broken-bone.svg |
+| broken bottle (lorc) | gameicons_lorc_broken-bottle.svg |
+| broken heart zone (lorc) | gameicons_lorc_broken-heart-zone.svg |
+| broken heart (lorc) | gameicons_lorc_broken-heart.svg |
+| broken ribbon (lorc) | gameicons_lorc_broken-ribbon.svg |
+| broken shield (lorc) | gameicons_lorc_broken-shield.svg |
+| broken skull (lorc) | gameicons_lorc_broken-skull.svg |
+| broken tablet (lorc) | gameicons_lorc_broken-tablet.svg |
+| bubble field (lorc) | gameicons_lorc_bubble-field.svg |
+| bubbles (lorc) | gameicons_lorc_bubbles.svg |
+| bubbling beam (lorc) | gameicons_lorc_bubbling-beam.svg |
+| bubbling bowl (lorc) | gameicons_lorc_bubbling-bowl.svg |
+| bubbling flask (lorc) | gameicons_lorc_bubbling-flask.svg |
+| bud (lorc) | gameicons_lorc_bud.svg |
+| bugle call (lorc) | gameicons_lorc_bugle-call.svg |
+| bulb (lorc) | gameicons_lorc_bulb.svg |
+| bull horns (lorc) | gameicons_lorc_bull-horns.svg |
+| bull (lorc) | gameicons_lorc_bull.svg |
+| bullets (lorc) | gameicons_lorc_bullets.svg |
+| burning blobs (lorc) | gameicons_lorc_burning-blobs.svg |
+| burning book (lorc) | gameicons_lorc_burning-book.svg |
+| burning dot (lorc) | gameicons_lorc_burning-dot.svg |
+| burning embers (lorc) | gameicons_lorc_burning-embers.svg |
+| burning eye (lorc) | gameicons_lorc_burning-eye.svg |
+| burning meteor (lorc) | gameicons_lorc_burning-meteor.svg |
+| burning passion (lorc) | gameicons_lorc_burning-passion.svg |
+| burning round shot (lorc) | gameicons_lorc_burning-round-shot.svg |
+| burning tree (lorc) | gameicons_lorc_burning-tree.svg |
+| burst blob (lorc) | gameicons_lorc_burst-blob.svg |
+| butterfly warning (lorc) | gameicons_lorc_butterfly-warning.svg |
+| butterfly (lorc) | gameicons_lorc_butterfly.svg |
+| caged ball (lorc) | gameicons_lorc_caged-ball.svg |
+| cake slice (lorc) | gameicons_lorc_cake-slice.svg |
+| caldera (lorc) | gameicons_lorc_caldera.svg |
+| campfire (lorc) | gameicons_lorc_campfire.svg |
+| candle flame (lorc) | gameicons_lorc_candle-flame.svg |
+| candle holder (lorc) | gameicons_lorc_candle-holder.svg |
+| candle light (lorc) | gameicons_lorc_candle-light.svg |
+| candle skull (lorc) | gameicons_lorc_candle-skull.svg |
+| candlebright (lorc) | gameicons_lorc_candlebright.svg |
+| cannister (lorc) | gameicons_lorc_cannister.svg |
+| cannon ball (lorc) | gameicons_lorc_cannon-ball.svg |
+| cannon shot (lorc) | gameicons_lorc_cannon-shot.svg |
+| cannon (lorc) | gameicons_lorc_cannon.svg |
+| capitol (lorc) | gameicons_lorc_capitol.svg |
+| cargo crane (lorc) | gameicons_lorc_cargo-crane.svg |
+| carillon (lorc) | gameicons_lorc_carillon.svg |
+| carnivore mouth (lorc) | gameicons_lorc_carnivore-mouth.svg |
+| carrion (lorc) | gameicons_lorc_carrion.svg |
+| cartwheel (lorc) | gameicons_lorc_cartwheel.svg |
+| cash (lorc) | gameicons_lorc_cash.svg |
+| castle (lorc) | gameicons_lorc_castle.svg |
+| cat (lorc) | gameicons_lorc_cat.svg |
+| cauldron (lorc) | gameicons_lorc_cauldron.svg |
+| celebration fire (lorc) | gameicons_lorc_celebration-fire.svg |
+| centipede (lorc) | gameicons_lorc_centipede.svg |
+| chained arrow heads (lorc) | gameicons_lorc_chained-arrow-heads.svg |
+| chained heart (lorc) | gameicons_lorc_chained-heart.svg |
+| chalice drops (lorc) | gameicons_lorc_chalice-drops.svg |
+| charged arrow (lorc) | gameicons_lorc_charged-arrow.svg |
+| charm (lorc) | gameicons_lorc_charm.svg |
+| checkbox tree (lorc) | gameicons_lorc_checkbox-tree.svg |
+| checked shield (lorc) | gameicons_lorc_checked-shield.svg |
+| checkered diamond (lorc) | gameicons_lorc_checkered-diamond.svg |
+| cheerful (lorc) | gameicons_lorc_cheerful.svg |
+| cheese wedge (lorc) | gameicons_lorc_cheese-wedge.svg |
+| chemical arrow (lorc) | gameicons_lorc_chemical-arrow.svg |
+| chemical bolt (lorc) | gameicons_lorc_chemical-bolt.svg |
+| chemical drop (lorc) | gameicons_lorc_chemical-drop.svg |
+| chemical tank (lorc) | gameicons_lorc_chemical-tank.svg |
+| chewed heart (lorc) | gameicons_lorc_chewed-heart.svg |
+| chewed skull (lorc) | gameicons_lorc_chewed-skull.svg |
+| chicken leg (lorc) | gameicons_lorc_chicken-leg.svg |
+| chopped skull (lorc) | gameicons_lorc_chopped-skull.svg |
+| circle cage (lorc) | gameicons_lorc_circle-cage.svg |
+| circle claws (lorc) | gameicons_lorc_circle-claws.svg |
+| circle sparks (lorc) | gameicons_lorc_circle-sparks.svg |
+| circuitry (lorc) | gameicons_lorc_circuitry.svg |
+| circular sawblade (lorc) | gameicons_lorc_circular-sawblade.svg |
+| claw hammer (lorc) | gameicons_lorc_claw-hammer.svg |
+| claw slashes (lorc) | gameicons_lorc_claw-slashes.svg |
+| claw string (lorc) | gameicons_lorc_claw-string.svg |
+| cloak dagger (lorc) | gameicons_lorc_cloak-dagger.svg |
+| clockwork (lorc) | gameicons_lorc_clockwork.svg |
+| cloud ring (lorc) | gameicons_lorc_cloud-ring.svg |
+| cloudy fork (lorc) | gameicons_lorc_cloudy-fork.svg |
+| clout (lorc) | gameicons_lorc_clout.svg |
+| clover (lorc) | gameicons_lorc_clover.svg |
+| cluster bomb (lorc) | gameicons_lorc_cluster-bomb.svg |
+| cobweb (lorc) | gameicons_lorc_cobweb.svg |
+| coffee mug (lorc) | gameicons_lorc_coffee-mug.svg |
+| coffin (lorc) | gameicons_lorc_coffin.svg |
+| cog lock (lorc) | gameicons_lorc_cog-lock.svg |
+| cog (lorc) | gameicons_lorc_cog.svg |
+| cogsplosion (lorc) | gameicons_lorc_cogsplosion.svg |
+| coiling curl (lorc) | gameicons_lorc_coiling-curl.svg |
+| cold heart (lorc) | gameicons_lorc_cold-heart.svg |
+| coma (lorc) | gameicons_lorc_coma.svg |
+| comb (lorc) | gameicons_lorc_comb.svg |
+| comet spark (lorc) | gameicons_lorc_comet-spark.svg |
+| compass (lorc) | gameicons_lorc_compass.svg |
+| concentration orb (lorc) | gameicons_lorc_concentration-orb.svg |
+| concentric crescents (lorc) | gameicons_lorc_concentric-crescents.svg |
+| condor emblem (lorc) | gameicons_lorc_condor-emblem.svg |
+| condylura skull (lorc) | gameicons_lorc_condylura-skull.svg |
+| conversation (lorc) | gameicons_lorc_conversation.svg |
+| cool spices (lorc) | gameicons_lorc_cool-spices.svg |
+| corked tube (lorc) | gameicons_lorc_corked-tube.svg |
+| corner explosion (lorc) | gameicons_lorc_corner-explosion.svg |
+| cowled (lorc) | gameicons_lorc_cowled.svg |
+| cpu shot (lorc) | gameicons_lorc_cpu-shot.svg |
+| crab claw (lorc) | gameicons_lorc_crab-claw.svg |
+| crab (lorc) | gameicons_lorc_crab.svg |
+| cracked alien skull (lorc) | gameicons_lorc_cracked-alien-skull.svg |
+| cracked ball dunk (lorc) | gameicons_lorc_cracked-ball-dunk.svg |
+| cracked disc (lorc) | gameicons_lorc_cracked-disc.svg |
+| cracked glass (lorc) | gameicons_lorc_cracked-glass.svg |
+| cracked helm (lorc) | gameicons_lorc_cracked-helm.svg |
+| cracked mask (lorc) | gameicons_lorc_cracked-mask.svg |
+| cracked saber (lorc) | gameicons_lorc_cracked-saber.svg |
+| cracked shield (lorc) | gameicons_lorc_cracked-shield.svg |
+| crags (lorc) | gameicons_lorc_crags.svg |
+| crenulated shield (lorc) | gameicons_lorc_crenulated-shield.svg |
+| crescent blade (lorc) | gameicons_lorc_crescent-blade.svg |
+| crested helmet (lorc) | gameicons_lorc_crested-helmet.svg |
+| croc jaws (lorc) | gameicons_lorc_croc-jaws.svg |
+| croc sword (lorc) | gameicons_lorc_croc-sword.svg |
+| croissants pupil (lorc) | gameicons_lorc_croissants-pupil.svg |
+| cross flare (lorc) | gameicons_lorc_cross-flare.svg |
+| cross mark (lorc) | gameicons_lorc_cross-mark.svg |
+| crossed air flows (lorc) | gameicons_lorc_crossed-air-flows.svg |
+| crossed axes (lorc) | gameicons_lorc_crossed-axes.svg |
+| crossed bones (lorc) | gameicons_lorc_crossed-bones.svg |
+| crossed chains (lorc) | gameicons_lorc_crossed-chains.svg |
+| crossed claws (lorc) | gameicons_lorc_crossed-claws.svg |
+| crossed pistols (lorc) | gameicons_lorc_crossed-pistols.svg |
+| crossed sabres (lorc) | gameicons_lorc_crossed-sabres.svg |
+| crossed slashes (lorc) | gameicons_lorc_crossed-slashes.svg |
 | garlic-chive | garlic-chive.svg |
 | garlic | garlic.svg |
 | generic-apple | generic-apple.svg |

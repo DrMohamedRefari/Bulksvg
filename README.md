@@ -2599,6 +2599,206 @@
 | beer bottle (delapouite) | gameicons_delapouite_beer-bottle.svg |
 | beer horn (delapouite) | gameicons_delapouite_beer-horn.svg |
 | beet (delapouite) | gameicons_delapouite_beet.svg |
+| belgium (delapouite) | gameicons_delapouite_belgium.svg |
+| bell pepper (delapouite) | gameicons_delapouite_bell-pepper.svg |
+| bellows (delapouite) | gameicons_delapouite_bellows.svg |
+| belt armor (delapouite) | gameicons_delapouite_belt-armor.svg |
+| berries bowl (delapouite) | gameicons_delapouite_berries-bowl.svg |
+| berry bush (delapouite) | gameicons_delapouite_berry-bush.svg |
+| biceps (delapouite) | gameicons_delapouite_biceps.svg |
+| billed cap (delapouite) | gameicons_delapouite_billed-cap.svg |
+| bindle (delapouite) | gameicons_delapouite_bindle.svg |
+| binoculars (delapouite) | gameicons_delapouite_binoculars.svg |
+| bird cage (delapouite) | gameicons_delapouite_bird-cage.svg |
+| bird house (delapouite) | gameicons_delapouite_bird-house.svg |
+| bird scepter (delapouite) | gameicons_delapouite_bird-scepter.svg |
+| bison (delapouite) | gameicons_delapouite_bison.svg |
+| black belt (delapouite) | gameicons_delapouite_black-belt.svg |
+| black bridge (delapouite) | gameicons_delapouite_black-bridge.svg |
+| black knight helm (delapouite) | gameicons_delapouite_black-knight-helm.svg |
+| black sea (delapouite) | gameicons_delapouite_black-sea.svg |
+| blacksmith (delapouite) | gameicons_delapouite_blacksmith.svg |
+| blanket (delapouite) | gameicons_delapouite_blanket.svg |
+| blindfold (delapouite) | gameicons_delapouite_blindfold.svg |
+| block house (delapouite) | gameicons_delapouite_block-house.svg |
+| bo (delapouite) | gameicons_delapouite_bo.svg |
+| boat engine (delapouite) | gameicons_delapouite_boat-engine.svg |
+| boat fishing (delapouite) | gameicons_delapouite_boat-fishing.svg |
+| boat horizon (delapouite) | gameicons_delapouite_boat-horizon.svg |
+| boat propeller (delapouite) | gameicons_delapouite_boat-propeller.svg |
+| body balance (delapouite) | gameicons_delapouite_body-balance.svg |
+| body height (delapouite) | gameicons_delapouite_body-height.svg |
+| bolivia (delapouite) | gameicons_delapouite_bolivia.svg |
+| bolt bomb (delapouite) | gameicons_delapouite_bolt-bomb.svg |
+| bolt cutter (delapouite) | gameicons_delapouite_bolt-cutter.svg |
+| bolt drop (delapouite) | gameicons_delapouite_bolt-drop.svg |
+| bolt spell cast (delapouite) | gameicons_delapouite_bolt-spell-cast.svg |
+| bone knife (delapouite) | gameicons_delapouite_bone-knife.svg |
+| bone mace (delapouite) | gameicons_delapouite_bone-mace.svg |
+| bonsai tree (delapouite) | gameicons_delapouite_bonsai-tree.svg |
+| book cover (delapouite) | gameicons_delapouite_book-cover.svg |
+| book pile (delapouite) | gameicons_delapouite_book-pile.svg |
+| bookshelf (delapouite) | gameicons_delapouite_bookshelf.svg |
+| boombox (delapouite) | gameicons_delapouite_boombox.svg |
+| boomerang cross (delapouite) | gameicons_delapouite_boomerang-cross.svg |
+| boomerang (delapouite) | gameicons_delapouite_boomerang.svg |
+| booze (delapouite) | gameicons_delapouite_booze.svg |
+| boss key (delapouite) | gameicons_delapouite_boss-key.svg |
+| bottle cap (delapouite) | gameicons_delapouite_bottle-cap.svg |
+| bottled shadow (delapouite) | gameicons_delapouite_bottled-shadow.svg |
+| boulder dash (delapouite) | gameicons_delapouite_boulder-dash.svg |
+| bouncing spring (delapouite) | gameicons_delapouite_bouncing-spring.svg |
+| bow arrow (delapouite) | gameicons_delapouite_bow-arrow.svg |
+| bow string (delapouite) | gameicons_delapouite_bow-string.svg |
+| bow tie ribbon (delapouite) | gameicons_delapouite_bow-tie-ribbon.svg |
+| bow tie (delapouite) | gameicons_delapouite_bow-tie.svg |
+| bowels (delapouite) | gameicons_delapouite_bowels.svg |
+| bowen knot (delapouite) | gameicons_delapouite_bowen-knot.svg |
+| bowling alley (delapouite) | gameicons_delapouite_bowling-alley.svg |
+| bowling pin (delapouite) | gameicons_delapouite_bowling-pin.svg |
+| bowling strike (delapouite) | gameicons_delapouite_bowling-strike.svg |
+| box cutter (delapouite) | gameicons_delapouite_box-cutter.svg |
+| box unpacking (delapouite) | gameicons_delapouite_box-unpacking.svg |
+| boxing ring (delapouite) | gameicons_delapouite_boxing-ring.svg |
+| bracer (delapouite) | gameicons_delapouite_bracer.svg |
+| brain dump (delapouite) | gameicons_delapouite_brain-dump.svg |
+| brain leak (delapouite) | gameicons_delapouite_brain-leak.svg |
+| brain tentacle (delapouite) | gameicons_delapouite_brain-tentacle.svg |
+| brasero (delapouite) | gameicons_delapouite_brasero.svg |
+| brass knuckles (delapouite) | gameicons_delapouite_brass-knuckles.svg |
+| brazil flag (delapouite) | gameicons_delapouite_brazil-flag.svg |
+| brazil (delapouite) | gameicons_delapouite_brazil.svg |
+| bread slice (delapouite) | gameicons_delapouite_bread-slice.svg |
+| bread (delapouite) | gameicons_delapouite_bread.svg |
+| brick pile (delapouite) | gameicons_delapouite_brick-pile.svg |
+| brick wall (delapouite) | gameicons_delapouite_brick-wall.svg |
+| briefcase (delapouite) | gameicons_delapouite_briefcase.svg |
+| broccoli (delapouite) | gameicons_delapouite_broccoli.svg |
+| broken axe (delapouite) | gameicons_delapouite_broken-axe.svg |
+| broken pottery (delapouite) | gameicons_delapouite_broken-pottery.svg |
+| broken wall (delapouite) | gameicons_delapouite_broken-wall.svg |
+| broom (delapouite) | gameicons_delapouite_broom.svg |
+| brute (delapouite) | gameicons_delapouite_brute.svg |
+| buffalo head (delapouite) | gameicons_delapouite_buffalo-head.svg |
+| bug net (delapouite) | gameicons_delapouite_bug-net.svg |
+| bulgaria (delapouite) | gameicons_delapouite_bulgaria.svg |
+| bulldozer (delapouite) | gameicons_delapouite_bulldozer.svg |
+| bullet bill (delapouite) | gameicons_delapouite_bullet-bill.svg |
+| bullet impacts (delapouite) | gameicons_delapouite_bullet-impacts.svg |
+| bully minion (delapouite) | gameicons_delapouite_bully-minion.svg |
+| bunk beds (delapouite) | gameicons_delapouite_bunk-beds.svg |
+| buoy (delapouite) | gameicons_delapouite_buoy.svg |
+| burning forest (delapouite) | gameicons_delapouite_burning-forest.svg |
+| bus doors (delapouite) | gameicons_delapouite_bus-doors.svg |
+| bus (delapouite) | gameicons_delapouite_bus.svg |
+| butter toast (delapouite) | gameicons_delapouite_butter-toast.svg |
+| butter (delapouite) | gameicons_delapouite_butter.svg |
+| butterfly flower (delapouite) | gameicons_delapouite_butterfly-flower.svg |
+| butterfly knife (delapouite) | gameicons_delapouite_butterfly-knife.svg |
+| button finger (delapouite) | gameicons_delapouite_button-finger.svg |
+| buy card (delapouite) | gameicons_delapouite_buy-card.svg |
+| byzantin temple (delapouite) | gameicons_delapouite_byzantin-temple.svg |
+| cabbage (delapouite) | gameicons_delapouite_cabbage.svg |
+| cable stayed bridge (delapouite) | gameicons_delapouite_cable-stayed-bridge.svg |
+| cactus pot (delapouite) | gameicons_delapouite_cactus-pot.svg |
+| cactus tap (delapouite) | gameicons_delapouite_cactus-tap.svg |
+| cactus (delapouite) | gameicons_delapouite_cactus.svg |
+| cadillac helm (delapouite) | gameicons_delapouite_cadillac-helm.svg |
+| caduceus (delapouite) | gameicons_delapouite_caduceus.svg |
+| caesar (delapouite) | gameicons_delapouite_caesar.svg |
+| cage (delapouite) | gameicons_delapouite_cage.svg |
+| calavera (delapouite) | gameicons_delapouite_calavera.svg |
+| calculator (delapouite) | gameicons_delapouite_calculator.svg |
+| calendar half year (delapouite) | gameicons_delapouite_calendar-half-year.svg |
+| calendar (delapouite) | gameicons_delapouite_calendar.svg |
+| caltrops (delapouite) | gameicons_delapouite_caltrops.svg |
+| camargue cross (delapouite) | gameicons_delapouite_camargue-cross.svg |
+| cambodia (delapouite) | gameicons_delapouite_cambodia.svg |
+| camel head (delapouite) | gameicons_delapouite_camel-head.svg |
+| camel (delapouite) | gameicons_delapouite_camel.svg |
+| camp cooking pot (delapouite) | gameicons_delapouite_camp-cooking-pot.svg |
+| camping tent (delapouite) | gameicons_delapouite_camping-tent.svg |
+| cancer (delapouite) | gameicons_delapouite_cancer.svg |
+| candles (delapouite) | gameicons_delapouite_candles.svg |
+| candlestick phone (delapouite) | gameicons_delapouite_candlestick-phone.svg |
+| candy canes (delapouite) | gameicons_delapouite_candy-canes.svg |
+| canned fish (delapouite) | gameicons_delapouite_canned-fish.svg |
+| canoe (delapouite) | gameicons_delapouite_canoe.svg |
+| cantua (delapouite) | gameicons_delapouite_cantua.svg |
+| cape armor (delapouite) | gameicons_delapouite_cape-armor.svg |
+| cape (delapouite) | gameicons_delapouite_cape.svg |
+| capricorn (delapouite) | gameicons_delapouite_capricorn.svg |
+| captain hat profile (delapouite) | gameicons_delapouite_captain-hat-profile.svg |
+| car battery (delapouite) | gameicons_delapouite_car-battery.svg |
+| car door (delapouite) | gameicons_delapouite_car-door.svg |
+| car key (delapouite) | gameicons_delapouite_car-key.svg |
+| car seat (delapouite) | gameicons_delapouite_car-seat.svg |
+| car wheel (delapouite) | gameicons_delapouite_car-wheel.svg |
+| carabiner (delapouite) | gameicons_delapouite_carabiner.svg |
+| carambola (delapouite) | gameicons_delapouite_carambola.svg |
+| caravan (delapouite) | gameicons_delapouite_caravan.svg |
+| caravel (delapouite) | gameicons_delapouite_caravel.svg |
+| card burn (delapouite) | gameicons_delapouite_card-burn.svg |
+| card exchange (delapouite) | gameicons_delapouite_card-exchange.svg |
+| card joker (delapouite) | gameicons_delapouite_card-joker.svg |
+| cardboard box closed (delapouite) | gameicons_delapouite_cardboard-box-closed.svg |
+| cardboard box (delapouite) | gameicons_delapouite_cardboard-box.svg |
+| cargo crate (delapouite) | gameicons_delapouite_cargo-crate.svg |
+| cargo ship (delapouite) | gameicons_delapouite_cargo-ship.svg |
+| carnival mask (delapouite) | gameicons_delapouite_carnival-mask.svg |
+| carnivorous plant (delapouite) | gameicons_delapouite_carnivorous-plant.svg |
+| carousel (delapouite) | gameicons_delapouite_carousel.svg |
+| carrot (delapouite) | gameicons_delapouite_carrot.svg |
+| cassowary head (delapouite) | gameicons_delapouite_cassowary-head.svg |
+| castle ruins (delapouite) | gameicons_delapouite_castle-ruins.svg |
+| castle (delapouite) | gameicons_delapouite_castle.svg |
+| caterpillar (delapouite) | gameicons_delapouite_caterpillar.svg |
+| cavalry (delapouite) | gameicons_delapouite_cavalry.svg |
+| cave entrance (delapouite) | gameicons_delapouite_cave-entrance.svg |
+| caveman (delapouite) | gameicons_delapouite_caveman.svg |
+| cctv camera (delapouite) | gameicons_delapouite_cctv-camera.svg |
+| ceiling barnacle (delapouite) | gameicons_delapouite_ceiling-barnacle.svg |
+| ceiling light (delapouite) | gameicons_delapouite_ceiling-light.svg |
+| cellar barrels (delapouite) | gameicons_delapouite_cellar-barrels.svg |
+| centaur heart (delapouite) | gameicons_delapouite_centaur-heart.svg |
+| centaur (delapouite) | gameicons_delapouite_centaur.svg |
+| centurion helmet (delapouite) | gameicons_delapouite_centurion-helmet.svg |
+| ceremonial mask (delapouite) | gameicons_delapouite_ceremonial-mask.svg |
+| chainsaw (delapouite) | gameicons_delapouite_chainsaw.svg |
+| chakram (delapouite) | gameicons_delapouite_chakram.svg |
+| chalk outline murder (delapouite) | gameicons_delapouite_chalk-outline-murder.svg |
+| champagne cork (delapouite) | gameicons_delapouite_champagne-cork.svg |
+| champions (delapouite) | gameicons_delapouite_champions.svg |
+| chanterelles (delapouite) | gameicons_delapouite_chanterelles.svg |
+| character (delapouite) | gameicons_delapouite_character.svg |
+| charging bull (delapouite) | gameicons_delapouite_charging-bull.svg |
+| charging (delapouite) | gameicons_delapouite_charging.svg |
+| chart (delapouite) | gameicons_delapouite_chart.svg |
+| chat bubble (delapouite) | gameicons_delapouite_chat-bubble.svg |
+| check mark (delapouite) | gameicons_delapouite_check-mark.svg |
+| checkered flag (delapouite) | gameicons_delapouite_checkered-flag.svg |
+| checklist (delapouite) | gameicons_delapouite_checklist.svg |
+| chef toque (delapouite) | gameicons_delapouite_chef-toque.svg |
+| chelsea boot (delapouite) | gameicons_delapouite_chelsea-boot.svg |
+| cherish (delapouite) | gameicons_delapouite_cherish.svg |
+| cherry (delapouite) | gameicons_delapouite_cherry.svg |
+| chest armor (delapouite) | gameicons_delapouite_chest-armor.svg |
+| chest (delapouite) | gameicons_delapouite_chest.svg |
+| chestnut leaf (delapouite) | gameicons_delapouite_chestnut-leaf.svg |
+| chicken oven (delapouite) | gameicons_delapouite_chicken-oven.svg |
+| chicken (delapouite) | gameicons_delapouite_chicken.svg |
+| chili pepper (delapouite) | gameicons_delapouite_chili-pepper.svg |
+| chimney (delapouite) | gameicons_delapouite_chimney.svg |
+| chips bag (delapouite) | gameicons_delapouite_chips-bag.svg |
+| chisel (delapouite) | gameicons_delapouite_chisel.svg |
+| choice (delapouite) | gameicons_delapouite_choice.svg |
+| chopsticks (delapouite) | gameicons_delapouite_chopsticks.svg |
+| church (delapouite) | gameicons_delapouite_church.svg |
+| cigale (delapouite) | gameicons_delapouite_cigale.svg |
+| cigar (delapouite) | gameicons_delapouite_cigar.svg |
+| cigarette (delapouite) | gameicons_delapouite_cigarette.svg |
+| circle forest (delapouite) | gameicons_delapouite_circle-forest.svg |
+| circling fish (delapouite) | gameicons_delapouite_circling-fish.svg |
 | garlic-chive | garlic-chive.svg |
 | garlic | garlic.svg |
 | generic-apple | generic-apple.svg |

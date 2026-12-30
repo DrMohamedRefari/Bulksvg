@@ -4199,6 +4199,206 @@
 | swiss army knife (delapouite) | gameicons_delapouite_swiss-army-knife.svg |
 | switch weapon (delapouite) | gameicons_delapouite_switch-weapon.svg |
 | switzerland (delapouite) | gameicons_delapouite_switzerland.svg |
+| sword altar (delapouite) | gameicons_delapouite_sword-altar.svg |
+| sword brandish (delapouite) | gameicons_delapouite_sword-brandish.svg |
+| sword mold (delapouite) | gameicons_delapouite_sword-mold.svg |
+| swords power (delapouite) | gameicons_delapouite_swords-power.svg |
+| sydney opera house (delapouite) | gameicons_delapouite_sydney-opera-house.svg |
+| t brick (delapouite) | gameicons_delapouite_t-brick.svg |
+| t rex skull (delapouite) | gameicons_delapouite_t-rex-skull.svg |
+| t shirt (delapouite) | gameicons_delapouite_t-shirt.svg |
+| table (delapouite) | gameicons_delapouite_table.svg |
+| tabletop players (delapouite) | gameicons_delapouite_tabletop-players.svg |
+| tacos (delapouite) | gameicons_delapouite_tacos.svg |
+| tadpole (delapouite) | gameicons_delapouite_tadpole.svg |
+| take my money (delapouite) | gameicons_delapouite_take-my-money.svg |
+| tall bridge (delapouite) | gameicons_delapouite_tall-bridge.svg |
+| tally mark 5 (delapouite) | gameicons_delapouite_tally-mark-5.svg |
+| tambourine (delapouite) | gameicons_delapouite_tambourine.svg |
+| tangerine (delapouite) | gameicons_delapouite_tangerine.svg |
+| tank top (delapouite) | gameicons_delapouite_tank-top.svg |
+| tanzania (delapouite) | gameicons_delapouite_tanzania.svg |
+| tap (delapouite) | gameicons_delapouite_tap.svg |
+| tapir (delapouite) | gameicons_delapouite_tapir.svg |
+| target poster (delapouite) | gameicons_delapouite_target-poster.svg |
+| target prize (delapouite) | gameicons_delapouite_target-prize.svg |
+| taurus (delapouite) | gameicons_delapouite_taurus.svg |
+| tavern sign (delapouite) | gameicons_delapouite_tavern-sign.svg |
+| teacher (delapouite) | gameicons_delapouite_teacher.svg |
+| team downgrade (delapouite) | gameicons_delapouite_team-downgrade.svg |
+| team idea (delapouite) | gameicons_delapouite_team-idea.svg |
+| team upgrade (delapouite) | gameicons_delapouite_team-upgrade.svg |
+| teapot leaves (delapouite) | gameicons_delapouite_teapot-leaves.svg |
+| tee pipe (delapouite) | gameicons_delapouite_tee-pipe.svg |
+| telescope (delapouite) | gameicons_delapouite_telescope.svg |
+| templar shield (delapouite) | gameicons_delapouite_templar-shield.svg |
+| temple door (delapouite) | gameicons_delapouite_temple-door.svg |
+| temple gate (delapouite) | gameicons_delapouite_temple-gate.svg |
+| temporary shield (delapouite) | gameicons_delapouite_temporary-shield.svg |
+| tennis ball (delapouite) | gameicons_delapouite_tennis-ball.svg |
+| tennis court (delapouite) | gameicons_delapouite_tennis-court.svg |
+| tennis racket (delapouite) | gameicons_delapouite_tennis-racket.svg |
+| tentacles barrier (delapouite) | gameicons_delapouite_tentacles-barrier.svg |
+| texas (delapouite) | gameicons_delapouite_texas.svg |
+| theater curtains (delapouite) | gameicons_delapouite_theater-curtains.svg |
+| theater (delapouite) | gameicons_delapouite_theater.svg |
+| thermometer cold (delapouite) | gameicons_delapouite_thermometer-cold.svg |
+| thermometer hot (delapouite) | gameicons_delapouite_thermometer-hot.svg |
+| think (delapouite) | gameicons_delapouite_think.svg |
+| thor hammer (delapouite) | gameicons_delapouite_thor-hammer.svg |
+| three friends (delapouite) | gameicons_delapouite_three-friends.svg |
+| throne king (delapouite) | gameicons_delapouite_throne-king.svg |
+| throwing ball (delapouite) | gameicons_delapouite_throwing-ball.svg |
+| thrust bend (delapouite) | gameicons_delapouite_thrust-bend.svg |
+| thumb down (delapouite) | gameicons_delapouite_thumb-down.svg |
+| thumb up (delapouite) | gameicons_delapouite_thumb-up.svg |
+| thwomp (delapouite) | gameicons_delapouite_thwomp.svg |
+| tiara (delapouite) | gameicons_delapouite_tiara.svg |
+| tic tac toe (delapouite) | gameicons_delapouite_tic-tac-toe.svg |
+| ticket (delapouite) | gameicons_delapouite_ticket.svg |
+| tie (delapouite) | gameicons_delapouite_tie.svg |
+| tiger head (delapouite) | gameicons_delapouite_tiger-head.svg |
+| tiger (delapouite) | gameicons_delapouite_tiger.svg |
+| tightrope (delapouite) | gameicons_delapouite_tightrope.svg |
+| time dynamite (delapouite) | gameicons_delapouite_time-dynamite.svg |
+| time synchronization (delapouite) | gameicons_delapouite_time-synchronization.svg |
+| tipi (delapouite) | gameicons_delapouite_tipi.svg |
+| tire iron cross (delapouite) | gameicons_delapouite_tire-iron-cross.svg |
+| tire iron (delapouite) | gameicons_delapouite_tire-iron.svg |
+| tire tracks (delapouite) | gameicons_delapouite_tire-tracks.svg |
+| tired eye (delapouite) | gameicons_delapouite_tired-eye.svg |
+| toaster (delapouite) | gameicons_delapouite_toaster.svg |
+| toggles (delapouite) | gameicons_delapouite_toggles.svg |
+| token (delapouite) | gameicons_delapouite_token.svg |
+| tomahawk (delapouite) | gameicons_delapouite_tomahawk.svg |
+| tomato (delapouite) | gameicons_delapouite_tomato.svg |
+| tongue (delapouite) | gameicons_delapouite_tongue.svg |
+| toolbox (delapouite) | gameicons_delapouite_toolbox.svg |
+| torch (delapouite) | gameicons_delapouite_torch.svg |
+| torpedo (delapouite) | gameicons_delapouite_torpedo.svg |
+| tortoise (delapouite) | gameicons_delapouite_tortoise.svg |
+| totem (delapouite) | gameicons_delapouite_totem.svg |
+| toucan (delapouite) | gameicons_delapouite_toucan.svg |
+| tow truck (delapouite) | gameicons_delapouite_tow-truck.svg |
+| towel (delapouite) | gameicons_delapouite_towel.svg |
+| tower bridge (delapouite) | gameicons_delapouite_tower-bridge.svg |
+| tower flag (delapouite) | gameicons_delapouite_tower-flag.svg |
+| toy mallet (delapouite) | gameicons_delapouite_toy-mallet.svg |
+| tracked robot (delapouite) | gameicons_delapouite_tracked-robot.svg |
+| traffic cone (delapouite) | gameicons_delapouite_traffic-cone.svg |
+| traffic lights green (delapouite) | gameicons_delapouite_traffic-lights-green.svg |
+| traffic lights orange (delapouite) | gameicons_delapouite_traffic-lights-orange.svg |
+| traffic lights ready to go (delapouite) | gameicons_delapouite_traffic-lights-ready-to-go.svg |
+| traffic lights red (delapouite) | gameicons_delapouite_traffic-lights-red.svg |
+| trail (delapouite) | gameicons_delapouite_trail.svg |
+| transform (delapouite) | gameicons_delapouite_transform.svg |
+| trash can (delapouite) | gameicons_delapouite_trash-can.svg |
+| travel dress (delapouite) | gameicons_delapouite_travel-dress.svg |
+| trebuchet (delapouite) | gameicons_delapouite_trebuchet.svg |
+| tree beehive (delapouite) | gameicons_delapouite_tree-beehive.svg |
+| tree door (delapouite) | gameicons_delapouite_tree-door.svg |
+| tree growth (delapouite) | gameicons_delapouite_tree-growth.svg |
+| tree roots (delapouite) | gameicons_delapouite_tree-roots.svg |
+| tree swing (delapouite) | gameicons_delapouite_tree-swing.svg |
+| triangle target (delapouite) | gameicons_delapouite_triangle-target.svg |
+| tribal gear (delapouite) | gameicons_delapouite_tribal-gear.svg |
+| tribal pendant (delapouite) | gameicons_delapouite_tribal-pendant.svg |
+| tribal shield (delapouite) | gameicons_delapouite_tribal-shield.svg |
+| tribunal jury (delapouite) | gameicons_delapouite_tribunal-jury.svg |
+| triceratops head (delapouite) | gameicons_delapouite_triceratops-head.svg |
+| trident shield (delapouite) | gameicons_delapouite_trident-shield.svg |
+| triforce (delapouite) | gameicons_delapouite_triforce.svg |
+| trinacria (delapouite) | gameicons_delapouite_trinacria.svg |
+| triple gate (delapouite) | gameicons_delapouite_triple-gate.svg |
+| triquetra (delapouite) | gameicons_delapouite_triquetra.svg |
+| trireme (delapouite) | gameicons_delapouite_trireme.svg |
+| troglodyte (delapouite) | gameicons_delapouite_troglodyte.svg |
+| trojan horse (delapouite) | gameicons_delapouite_trojan-horse.svg |
+| trophies shelf (delapouite) | gameicons_delapouite_trophies-shelf.svg |
+| trophy cup (delapouite) | gameicons_delapouite_trophy-cup.svg |
+| tropical fish (delapouite) | gameicons_delapouite_tropical-fish.svg |
+| trowel (delapouite) | gameicons_delapouite_trowel.svg |
+| truce (delapouite) | gameicons_delapouite_truce.svg |
+| truck (delapouite) | gameicons_delapouite_truck.svg |
+| trumpet flag (delapouite) | gameicons_delapouite_trumpet-flag.svg |
+| trumpet (delapouite) | gameicons_delapouite_trumpet.svg |
+| trunk mushroom (delapouite) | gameicons_delapouite_trunk-mushroom.svg |
+| tumbleweed (delapouite) | gameicons_delapouite_tumbleweed.svg |
+| tunisia (delapouite) | gameicons_delapouite_tunisia.svg |
+| turban (delapouite) | gameicons_delapouite_turban.svg |
+| turbine (delapouite) | gameicons_delapouite_turbine.svg |
+| turnstile (delapouite) | gameicons_delapouite_turnstile.svg |
+| tusks flag (delapouite) | gameicons_delapouite_tusks-flag.svg |
+| tv remote (delapouite) | gameicons_delapouite_tv-remote.svg |
+| tv tower (delapouite) | gameicons_delapouite_tv-tower.svg |
+| tv (delapouite) | gameicons_delapouite_tv.svg |
+| two coins (delapouite) | gameicons_delapouite_two-coins.svg |
+| two handed sword (delapouite) | gameicons_delapouite_two-handed-sword.svg |
+| udder (delapouite) | gameicons_delapouite_udder.svg |
+| ufo (delapouite) | gameicons_delapouite_ufo.svg |
+| uluru (delapouite) | gameicons_delapouite_uluru.svg |
+| umbrella bayonet (delapouite) | gameicons_delapouite_umbrella-bayonet.svg |
+| unbalanced (delapouite) | gameicons_delapouite_unbalanced.svg |
+| underground cave (delapouite) | gameicons_delapouite_underground-cave.svg |
+| underwear shorts (delapouite) | gameicons_delapouite_underwear-shorts.svg |
+| underwear (delapouite) | gameicons_delapouite_underwear.svg |
+| unicorn (delapouite) | gameicons_delapouite_unicorn.svg |
+| unicycle (delapouite) | gameicons_delapouite_unicycle.svg |
+| union jack (delapouite) | gameicons_delapouite_union-jack.svg |
+| up card (delapouite) | gameicons_delapouite_up-card.svg |
+| upgrade (delapouite) | gameicons_delapouite_upgrade.svg |
+| uprising (delapouite) | gameicons_delapouite_uprising.svg |
+| ursa major (delapouite) | gameicons_delapouite_ursa-major.svg |
+| uruguay (delapouite) | gameicons_delapouite_uruguay.svg |
+| usa flag (delapouite) | gameicons_delapouite_usa-flag.svg |
+| usb key (delapouite) | gameicons_delapouite_usb-key.svg |
+| ushanka (delapouite) | gameicons_delapouite_ushanka.svg |
+| uzi (delapouite) | gameicons_delapouite_uzi.svg |
+| vacuum cleaner (delapouite) | gameicons_delapouite_vacuum-cleaner.svg |
+| valve (delapouite) | gameicons_delapouite_valve.svg |
+| vampire cape (delapouite) | gameicons_delapouite_vampire-cape.svg |
+| vampire dracula (delapouite) | gameicons_delapouite_vampire-dracula.svg |
+| van damme split (delapouite) | gameicons_delapouite_van-damme-split.svg |
+| velocipede (delapouite) | gameicons_delapouite_velocipede.svg |
+| velociraptor tracks (delapouite) | gameicons_delapouite_velociraptor-tracks.svg |
+| velociraptor (delapouite) | gameicons_delapouite_velociraptor.svg |
+| vending machine (delapouite) | gameicons_delapouite_vending-machine.svg |
+| venezuela (delapouite) | gameicons_delapouite_venezuela.svg |
+| venus of willendorf (delapouite) | gameicons_delapouite_venus-of-willendorf.svg |
+| vertical banner (delapouite) | gameicons_delapouite_vertical-banner.svg |
+| vertical flip (delapouite) | gameicons_delapouite_vertical-flip.svg |
+| vibrating shield (delapouite) | gameicons_delapouite_vibrating-shield.svg |
+| vibrating smartphone (delapouite) | gameicons_delapouite_vibrating-smartphone.svg |
+| video camera (delapouite) | gameicons_delapouite_video-camera.svg |
+| video conference (delapouite) | gameicons_delapouite_video-conference.svg |
+| viking church (delapouite) | gameicons_delapouite_viking-church.svg |
+| viking head (delapouite) | gameicons_delapouite_viking-head.svg |
+| viking helmet (delapouite) | gameicons_delapouite_viking-helmet.svg |
+| viking longhouse (delapouite) | gameicons_delapouite_viking-longhouse.svg |
+| viking shield (delapouite) | gameicons_delapouite_viking-shield.svg |
+| village (delapouite) | gameicons_delapouite_village.svg |
+| vines (delapouite) | gameicons_delapouite_vines.svg |
+| virgo (delapouite) | gameicons_delapouite_virgo.svg |
+| virtual marker (delapouite) | gameicons_delapouite_virtual-marker.svg |
+| vitruvian man (delapouite) | gameicons_delapouite_vitruvian-man.svg |
+| volleyball ball (delapouite) | gameicons_delapouite_volleyball-ball.svg |
+| vote (delapouite) | gameicons_delapouite_vote.svg |
+| vr headset (delapouite) | gameicons_delapouite_vr-headset.svg |
+| vuvuzelas (delapouite) | gameicons_delapouite_vuvuzelas.svg |
+| walk (delapouite) | gameicons_delapouite_walk.svg |
+| walkie talkie (delapouite) | gameicons_delapouite_walkie-talkie.svg |
+| walking scout (delapouite) | gameicons_delapouite_walking-scout.svg |
+| walking turret (delapouite) | gameicons_delapouite_walking-turret.svg |
+| wall light (delapouite) | gameicons_delapouite_wall-light.svg |
+| wallet (delapouite) | gameicons_delapouite_wallet.svg |
+| walrus head (delapouite) | gameicons_delapouite_walrus-head.svg |
+| wanted reward (delapouite) | gameicons_delapouite_wanted-reward.svg |
+| war axe (delapouite) | gameicons_delapouite_war-axe.svg |
+| war bonnet (delapouite) | gameicons_delapouite_war-bonnet.svg |
+| war pick (delapouite) | gameicons_delapouite_war-pick.svg |
+| warehouse (delapouite) | gameicons_delapouite_warehouse.svg |
+| warhammer (delapouite) | gameicons_delapouite_warhammer.svg |
+| warlock eye (delapouite) | gameicons_delapouite_warlock-eye.svg |
 | garlic-chive | garlic-chive.svg |
 | garlic | garlic.svg |
 | generic-apple | generic-apple.svg |

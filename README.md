@@ -1,260 +1,305 @@
-# Open Crop Icons (SVG Only)
+# Bulksvg Index
 
-- المصدر: https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons
-- إجمالي ملفات SVG الفريدة: 253
-
-| اسم الملف | العنوان | التصنيف | المؤلف/المصدر | الترخيص | رابط الصفحة الأصلية أو الـ DOI إن وجد |
-|---|---|---|---|---|---|
-| `acorn-squash.svg` | Acorn Squash | acorn-squash | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/acorn-squash |
-| `adjuma-pepper.svg` | Adjuma Pepper | adjuma-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/adjuma-pepper |
-| `aji-dulce-pepper.svg` | Aji Dulce Pepper | aji-dulce-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/aji-dulce-pepper |
-| `aleppo-pepper.svg` | Aleppo Pepper | aleppo-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/aleppo-pepper |
-| `almond.svg` | Almond | almond | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/almond |
-| `anaheim-pepper.svg` | Anaheim Pepper | anaheim-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/anaheim-pepper |
-| `apricot.svg` | Apricot | apricot | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/apricot |
-| `arugula.svg` | Arugula | arugula | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/arugula |
-| `asian-pear.svg` | Asian Pear | asian-pear | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/asian-pear |
-| `asparagus.svg` | Asparagus | asparagus | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/asparagus |
-| `atrichoke.svg` | Atrichoke | atrichoke | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/atrichoke |
-| `banana-pepper.svg` | Banana Pepper | banana-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/banana-pepper |
-| `barley.svg` | Barley | barley | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/barley |
-| `basil.svg` | Basil | basil | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/basil |
-| `beet.svg` | Beet | beet | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/beet |
-| `belgian-endive.svg` | Belgian Endive | belgian-endive | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/belgian-endive |
-| `bibb-lettuce.svg` | Bibb Lettuce | bibb-lettuce | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/bibb-lettuce |
-| `bing-cherry.svg` | Bing Cherry | bing-cherry | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/bing-cherry |
-| `birds-eye-chili.svg` | Birds Eye Chili | birds-eye-chili | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/birds-eye-chili |
-| `bishops-crown-pepper.svg` | Bishops Crown Pepper | bishops-crown-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/bishops-crown-pepper |
-| `black-habanero.svg` | Black Habanero | black-habanero | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/black-habanero |
-| `black-prince-tomato.svg` | Black Prince Tomato | black-prince-tomato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/black-prince-tomato |
-| `black-salsify.svg` | Black Salsify | black-salsify | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/black-salsify |
-| `blackberry.svg` | Blackberry | blackberry | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/blackberry |
-| `blue-lake-bean.svg` | Blue Lake Bean | blue-lake-bean | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/blue-lake-bean |
-| `blue-oyster.svg` | Blue Oyster | blue-oyster | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/blue-oyster |
-| `blueberry.svg` | Blueberry | blueberry | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/blueberry |
-| `bok-choy.svg` | Bok Choy | bok-choy | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/bok-choy |
-| `borage.svg` | Borage | borage | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/borage |
-| `brazilian-starfish-pepper.svg` | Brazilian Starfish Pepper | brazilian-starfish-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/brazilian-starfish-pepper |
-| `broad-bean.svg` | Broad Bean | broad-bean | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/broad-bean |
-| `broccoli.svg` | Broccoli | broccoli | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/broccoli |
-| `brussel-sprout.svg` | Brussel Sprout | brussel-sprout | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/brussel-sprout |
-| `butternut-squash.svg` | Butternut Squash | butternut-squash | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/butternut-squash |
-| `california-poppy.svg` | California Poppy | california-poppy | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/california-poppy |
-| `cannabis.svg` | Cannabis | cannabis | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cannabis |
-| `cantaloupe.svg` | Cantaloupe | cantaloupe | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cantaloupe |
-| `carrot.svg` | Carrot | carrot | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/carrot |
-| `cascabel-chili.svg` | Cascabel Chili | cascabel-chili | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cascabel-chili |
-| `cauliflower.svg` | Cauliflower | cauliflower | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cauliflower |
-| `cayenne-pepper.svg` | Cayenne Pepper | cayenne-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cayenne-pepper |
-| `celeriac-root.svg` | Celeriac Root | celeriac-root | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/celeriac-root |
-| `celery.svg` | Celery | celery | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/celery |
-| `chamomile.svg` | Chamomile | chamomile | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/chamomile |
-| `chantrelle.svg` | Chantrelle | chantrelle | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/chantrelle |
-| `cheongyang-pepper.svg` | Cheongyang Pepper | cheongyang-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cheongyang-pepper |
-| `cherokee-purple-tomato.svg` | Cherokee Purple Tomato | cherokee-purple-tomato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cherokee-purple-tomato |
-| `cherry-bell-radish.svg` | Cherry Bell Radish | cherry-bell-radish | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cherry-bell-radish |
-| `cherry-stuffer-pepper.svg` | Cherry Stuffer Pepper | cherry-stuffer-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cherry-stuffer-pepper |
-| `cherry-tomato.svg` | Cherry Tomato | cherry-tomato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cherry-tomato |
-| `chile-de-aborol-pepper.svg` | Chile De Aborol Pepper | chile-de-aborol-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/chile-de-aborol-pepper |
-| `cilantro.svg` | Cilantro | cilantro | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cilantro |
-| `cinnamon-cap.svg` | Cinnamon Cap | cinnamon-cap | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cinnamon-cap |
-| `claytonia.svg` | Claytonia | claytonia | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/claytonia |
-| `collard-greens.svg` | Collard Greens | collard-greens | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/collard-greens |
-| `corn-24px.svg` | Corn 24Px | corn | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/corn |
-| `corn-32px.svg` | Corn 32Px | corn | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/corn |
-| `corn-64px.svg` | Corn 64Px | corn | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/corn |
-| `corn.svg` | Corn | corn | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/corn |
-| `cotton.svg` | Cotton | cotton | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cotton |
-| `cremini.svg` | Cremini | cremini | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cremini |
-| `cubanelle-pepper.svg` | Cubanelle Pepper | cubanelle-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cubanelle-pepper |
-| `cucumber.svg` | Cucumber | cucumber | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/cucumber |
-| `curly-endive.svg` | Curly Endive | curly-endive | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/curly-endive |
-| `curly-kale.svg` | Curly Kale | curly-kale | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/curly-kale |
-| `dandelion.svg` | Dandelion | dandelion | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/dandelion |
-| `datil-pepper.svg` | Datil Pepper | datil-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/datil-pepper |
-| `delicata-squash.svg` | Delicata Squash | delicata-squash | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/delicata-squash |
-| `diablito-pepper.svg` | Diablito Pepper | diablito-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/diablito-pepper |
-| `dill.svg` | Dill | dill | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/dill |
-| `dundicut-pepper.svg` | Dundicut Pepper | dundicut-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/dundicut-pepper |
-| `echinacea.svg` | Echinacea | echinacea | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/echinacea |
-| `eggplant.svg` | Eggplant | eggplant | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/eggplant |
-| `facing-heaven-pepper.svg` | Facing Heaven Pepper | facing-heaven-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/facing-heaven-pepper |
-| `fatilii-pepper.svg` | Fatilii Pepper | fatilii-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/fatilii-pepper |
-| `fennel.svg` | Fennel | fennel | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/fennel |
-| `french-breakfast-radish.svg` | French Breakfast Radish | french-breakfast-radish | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/french-breakfast-radish |
-| `fresno-pepper.svg` | Fresno Pepper | fresno-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/fresno-pepper |
-| `fuji-apple.svg` | Fuji Apple | fuji-apple | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/fuji-apple |
-| `gala-apple.svg` | Gala Apple | gala-apple | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/gala-apple |
-| `galangal.svg` | Galangal | galangal | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/galangal |
-| `garlic-chive.svg` | Garlic Chive | garlic-chive | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/garlic-chive |
-| `garlic.svg` | Garlic | garlic | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/garlic |
-| `generic-apple.svg` | Generic Apple | generic-apple | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/generic-apple |
-| `generic-flower.svg` | Generic Flower | generic-flower | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/generic-flower |
-| `generic-melon.svg` | Generic Melon | generic-melon | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/generic-melon |
-| `generic-mushroom.svg` | Generic Mushroom | generic-mushroom | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/generic-mushroom |
-| `generic-plant.svg` | Generic Plant | generic-plant | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/generic-plant |
-| `german-chamomile.svg` | German Chamomile | german-chamomile | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/german-chamomile |
-| `ghost-pepper.svg` | Ghost Pepper | ghost-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/ghost-pepper |
-| `ginger.svg` | Ginger | ginger | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/ginger |
-| `golden-beet.svg` | Golden Beet | golden-beet | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/golden-beet |
-| `golden-delicious-apple.svg` | Golden Delicious Apple | golden-delicious-apple | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/golden-delicious-apple |
-| `granny-smith-apple.svg` | Granny Smith Apple | granny-smith-apple | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/granny-smith-apple |
-| `green-anjou-pear.svg` | Green Anjou Pear | green-anjou-pear | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/green-anjou-pear |
-| `green-bartlett-pear.svg` | Green Bartlett Pear | green-bartlett-pear | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/green-bartlett-pear |
-| `green-bell-pepper.svg` | Green Bell Pepper | green-bell-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/green-bell-pepper |
-| `green-birds-eye-chili.svg` | Green Birds Eye Chili | green-birds-eye-chili | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/green-birds-eye-chili |
-| `green-cabbage.svg` | Green Cabbage | green-cabbage | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/green-cabbage |
-| `green-onion.svg` | Green Onion | green-onion | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/green-onion |
-| `green-serrano-pepper.svg` | Green Serrano Pepper | green-serrano-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/green-serrano-pepper |
-| `green-tabasco-pepper.svg` | Green Tabasco Pepper | green-tabasco-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/green-tabasco-pepper |
-| `green-zebra-tomato.svg` | Green Zebra Tomato | green-zebra-tomato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/green-zebra-tomato |
-| `guajillo-pepper.svg` | Guajillo Pepper | guajillo-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/guajillo-pepper |
-| `habanero-pepper.svg` | Habanero Pepper | habanero-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/habanero-pepper |
-| `hemp.svg` | Hemp | hemp | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/hemp |
-| `hillbilly-tomato.svg` | Hillbilly Tomato | hillbilly-tomato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/hillbilly-tomato |
-| `honeydew.svg` | Honeydew | honeydew | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/honeydew |
-| `hop.svg` | Hop | hop | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/hop |
-| `hungarian-wax-pepper.svg` | Hungarian Wax Pepper | hungarian-wax-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/hungarian-wax-pepper |
-| `iceberg.svg` | Iceberg | iceberg | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/iceberg |
-| `icicle-radish.svg` | Icicle Radish | icicle-radish | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/icicle-radish |
-| `indigo.svg` | Indigo | indigo | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/indigo |
-| `jalapeno.svg` | Jalapeno | jalapeno | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/jalapeno |
-| `japanese-yam.svg` | Japanese Yam | japanese-yam | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/japanese-yam |
-| `kabocha-squash.svg` | Kabocha Squash | kabocha-squash | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/kabocha-squash |
-| `kohlrabi.svg` | Kohlrabi | kohlrabi | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/kohlrabi |
-| `lacianto-kale.svg` | Lacianto Kale | lacianto-kale | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/lacianto-kale |
-| `lavender.svg` | Lavender | lavender | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/lavender |
-| `leek.svg` | Leek | leek | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/leek |
-| `lemon-balm.svg` | Lemon Balm | lemon-balm | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/lemon-balm |
-| `lemon-drop-pepper.svg` | Lemon Drop Pepper | lemon-drop-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/lemon-drop-pepper |
-| `lemon-verbena.svg` | Lemon Verbena | lemon-verbena | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/lemon-verbena |
-| `lemongrass.svg` | Lemongrass | lemongrass | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/lemongrass |
-| `lima-bean.svg` | Lima Bean | lima-bean | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/lima-bean |
-| `lions-mane.svg` | Lions Mane | lions-mane | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/lions-mane |
-| `loose-leaf-lettuce.svg` | Loose Leaf Lettuce | loose-leaf-lettuce | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/loose-leaf-lettuce |
-| `lovage.svg` | Lovage | lovage | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/lovage |
-| `madame-jeanette-pepper.svg` | Madame Jeanette Pepper | madame-jeanette-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/madame-jeanette-pepper |
-| `majoram.svg` | Majoram | majoram | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/majoram |
-| `malagueta-pepper.svg` | Malagueta Pepper | malagueta-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/malagueta-pepper |
-| `marshmallow.svg` | Marshmallow | marshmallow | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/marshmallow |
-| `medusa-pepper.svg` | Medusa Pepper | medusa-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/medusa-pepper |
-| `mint.svg` | Mint | mint | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/mint |
-| `money-tree.svg` | Money Tree | money-tree | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/money-tree |
-| `mugwort.svg` | Mugwort | mugwort | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/mugwort |
-| `napa-cabbage.svg` | Napa Cabbage | napa-cabbage | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/napa-cabbage |
-| `nectratine.svg` | Nectratine | nectratine | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/nectratine |
-| `oat.svg` | Oat | oat | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/oat |
-| `okra.svg` | Okra | okra | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/okra |
-| `onion-chive.svg` | Onion Chive | onion-chive | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/onion-chive |
-| `orange-bell-pepper.svg` | Orange Bell Pepper | orange-bell-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/orange-bell-pepper |
-| `orange-scotch-bonnet.svg` | Orange Scotch Bonnet | orange-scotch-bonnet | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/orange-scotch-bonnet |
-| `oregano.svg` | Oregano | oregano | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/oregano |
-| `ornamental-gourd.svg` | Ornamental Gourd | ornamental-gourd | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/ornamental-gourd |
-| `parsley.svg` | Parsley | parsley | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/parsley |
-| `parsnip.svg` | Parsnip | parsnip | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/parsnip |
-| `pattypan-squash.svg` | Pattypan Squash | pattypan-squash | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/pattypan-squash |
-| `peach.svg` | Peach | peach | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/peach |
-| `peanut.svg` | Peanut | peanut | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/peanut |
-| `peppadew-pepper.svg` | Peppadew Pepper | peppadew-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/peppadew-pepper |
-| `pequin-pepper.svg` | Pequin Pepper | pequin-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/pequin-pepper |
-| `peter-pepper.svg` | Peter Pepper | peter-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/peter-pepper |
-| `pimento-pepper.svg` | Pimento Pepper | pimento-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/pimento-pepper |
-| `pineapple-tomato.svg` | Pineapple Tomato | pineapple-tomato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/pineapple-tomato |
-| `pink-oyster.svg` | Pink Oyster | pink-oyster | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/pink-oyster |
-| `plantain.svg` | Plantain | plantain | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/plantain |
-| `plum.svg` | Plum | plum | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/plum |
-| `poblano-pepper.svg` | Poblano Pepper | poblano-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/poblano-pepper |
-| `pointed-cabbage.svg` | Pointed Cabbage | pointed-cabbage | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/pointed-cabbage |
-| `porcino.svg` | Porcino | porcino | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/porcino |
-| `portabello.svg` | Portabello | portabello | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/portabello |
-| `psilocybin.svg` | Psilocybin | psilocybin | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/psilocybin |
-| `pumpkin-24px.svg` | Pumpkin 24Px | pumpkin | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/pumpkin |
-| `pumpkin-32px.svg` | Pumpkin 32Px | pumpkin | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/pumpkin |
-| `pumpkin-64px.svg` | Pumpkin 64Px | pumpkin | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/pumpkin |
-| `pumpkin.svg` | Pumpkin | pumpkin | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/pumpkin |
-| `purple-carrot.svg` | Purple Carrot | purple-carrot | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/purple-carrot |
-| `purple-cauliflower.svg` | Purple Cauliflower | purple-cauliflower | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/purple-cauliflower |
-| `purple-pod-bean.svg` | Purple Pod Bean | purple-pod-bean | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/purple-pod-bean |
-| `purple-potato.svg` | Purple Potato | purple-potato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/purple-potato |
-| `radicchio.svg` | Radicchio | radicchio | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/radicchio |
-| `rainbow-chard.svg` | Rainbow Chard | rainbow-chard | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/rainbow-chard |
-| `rainier-cherry.svg` | Rainier Cherry | rainier-cherry | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/rainier-cherry |
-| `raspberry.svg` | Raspberry | raspberry | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/raspberry |
-| `red-anjou-pear.svg` | Red Anjou Pear | red-anjou-pear | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-anjou-pear |
-| `red-bartlett-pear.svg` | Red Bartlett Pear | red-bartlett-pear | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-bartlett-pear |
-| `red-bell-pepper.svg` | Red Bell Pepper | red-bell-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-bell-pepper |
-| `red-cabbage.svg` | Red Cabbage | red-cabbage | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-cabbage |
-| `red-carrot.svg` | Red Carrot | red-carrot | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-carrot |
-| `red-chard.svg` | Red Chard | red-chard | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-chard |
-| `red-curly-kale.svg` | Red Curly Kale | red-curly-kale | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-curly-kale |
-| `red-giant-mustard.svg` | Red Giant Mustard | red-giant-mustard | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-giant-mustard |
-| `red-gold-potato.svg` | Red Gold Potato | red-gold-potato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-gold-potato |
-| `red-kuri-squash.svg` | Red Kuri Squash | red-kuri-squash | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-kuri-squash |
-| `red-onion.svg` | Red Onion | red-onion | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-onion |
-| `red-pointed-cabbage.svg` | Red Pointed Cabbage | red-pointed-cabbage | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-pointed-cabbage |
-| `red-russian-kale.svg` | Red Russian Kale | red-russian-kale | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-russian-kale |
-| `red-savina-pepper.svg` | Red Savina Pepper | red-savina-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-savina-pepper |
-| `red-scotch-bonnet.svg` | Red Scotch Bonnet | red-scotch-bonnet | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-scotch-bonnet |
-| `red-serrano-pepper.svg` | Red Serrano Pepper | red-serrano-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-serrano-pepper |
-| `red-tabasco-pepper.svg` | Red Tabasco Pepper | red-tabasco-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/red-tabasco-pepper |
-| `rice.svg` | Rice | rice | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/rice |
-| `rocoto-pepper.svg` | Rocoto Pepper | rocoto-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/rocoto-pepper |
-| `romaine.svg` | Romaine | romaine | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/romaine |
-| `rosemary.svg` | Rosemary | rosemary | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/rosemary |
-| `runner-bean.svg` | Runner Bean | runner-bean | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/runner-bean |
-| `russet-potato.svg` | Russet Potato | russet-potato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/russet-potato |
-| `rutabaga.svg` | Rutabaga | rutabaga | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/rutabaga |
-| `rye.svg` | Rye | rye | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/rye |
-| `sage.svg` | Sage | sage | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/sage |
-| `salsify.svg` | Salsify | salsify | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/salsify |
-| `santa-fe-grande-pepper.svg` | Santa Fe Grande Pepper | santa-fe-grande-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/santa-fe-grande-pepper |
-| `savoy-cabbage.svg` | Savoy Cabbage | savoy-cabbage | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/savoy-cabbage |
-| `shallot.svg` | Shallot | shallot | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/shallot |
-| `shiitake.svg` | Shiitake | shiitake | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/shiitake |
-| `shishito-pepper.svg` | Shishito Pepper | shishito-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/shishito-pepper |
-| `siling-labuyo-pepper.svg` | Siling Labuyo Pepper | siling-labuyo-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/siling-labuyo-pepper |
-| `snap-pea.svg` | Snap Pea | snap-pea | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/snap-pea |
-| `sorghum-millet.svg` | Sorghum Millet | sorghum-millet | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/sorghum-millet |
-| `soy-bean.svg` | Soy Bean | soy-bean | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/soy-bean |
-| `spaghetti-squash.svg` | Spaghetti Squash | spaghetti-squash | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/spaghetti-squash |
-| `spinach.svg` | Spinach | spinach | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/spinach |
-| `spring-onion.svg` | Spring Onion | spring-onion | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/spring-onion |
-| `st-johns-wort.svg` | St Johns Wort | st-johns-wort | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/st-johns-wort |
-| `stevia.svg` | Stevia | stevia | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/stevia |
-| `strawberry.svg` | Strawberry | strawberry | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/strawberry |
-| `striped-cavern-tomato.svg` | Striped Cavern Tomato | striped-cavern-tomato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/striped-cavern-tomato |
-| `sugar-cane.svg` | Sugar Cane | sugar-cane | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/sugar-cane |
-| `sunflower.svg` | Sunflower | sunflower | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/sunflower |
-| `sunray-tomato.svg` | Sunray Tomato | sunray-tomato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/sunray-tomato |
-| `sweet-italian-pepper.svg` | Sweet Italian Pepper | sweet-italian-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/sweet-italian-pepper |
-| `sweet-potato.svg` | Sweet Potato | sweet-potato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/sweet-potato |
-| `swiss-chard.svg` | Swiss Chard | swiss-chard | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/swiss-chard |
-| `taro.svg` | Taro | taro | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/taro |
-| `thyme.svg` | Thyme | thyme | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/thyme |
-| `tomatillo.svg` | Tomatillo | tomatillo | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/tomatillo |
-| `tomato.svg` | Tomato | tomato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/tomato |
-| `trinidad-moruga-scorpion-pepper.svg` | Trinidad Moruga Scorpion Pepper | trinidad-moruga-scorpion-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/trinidad-moruga-scorpion-pepper |
-| `trinidad-scorpion-butch-t-pepper.svg` | Trinidad Scorpion Butch T Pepper | trinidad-scorpion-butch-t-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/trinidad-scorpion-butch-t-pepper |
-| `trumpet.svg` | Trumpet | trumpet | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/trumpet |
-| `tulsi.svg` | Tulsi | tulsi | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/tulsi |
-| `turmeric.svg` | Turmeric | turmeric | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/turmeric |
-| `turnip.svg` | Turnip | turnip | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/turnip |
-| `watercress.svg` | Watercress | watercress | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/watercress |
-| `watermelon-radish.svg` | Watermelon Radish | watermelon-radish | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/watermelon-radish |
-| `watermelon.svg` | Watermelon | watermelon | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/watermelon |
-| `wax-bean.svg` | Wax Bean | wax-bean | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/wax-bean |
-| `wheat.svg` | Wheat | wheat | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/wheat |
-| `white-button.svg` | White Button | white-button | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/white-button |
-| `white-carrot.svg` | White Carrot | white-carrot | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/white-carrot |
-| `white-onion.svg` | White Onion | white-onion | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/white-onion |
-| `white-oyster.svg` | White Oyster | white-oyster | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/white-oyster |
-| `wormwood.svg` | Wormwood | wormwood | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/wormwood |
-| `yellow-bell-pepper.svg` | Yellow Bell Pepper | yellow-bell-pepper | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/yellow-bell-pepper |
-| `yellow-carrot.svg` | Yellow Carrot | yellow-carrot | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/yellow-carrot |
-| `yellow-cauliflower.svg` | Yellow Cauliflower | yellow-cauliflower | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/yellow-cauliflower |
-| `yellow-onion.svg` | Yellow Onion | yellow-onion | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/yellow-onion |
-| `yellow-oyster.svg` | Yellow Oyster | yellow-oyster | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/yellow-oyster |
-| `yellow-scotch-bonnet.svg` | Yellow Scotch Bonnet | yellow-scotch-bonnet | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/yellow-scotch-bonnet |
-| `yellow-squash.svg` | Yellow Squash | yellow-squash | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/yellow-squash |
-| `youkon-gold-potato.svg` | Youkon Gold Potato | youkon-gold-potato | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/youkon-gold-potato |
-| `zucchini.svg` | Zucchini | zucchini | OpenFarm / open-crop-icons | CC0 | https://github.com/openfarmcc/open-crop-icons/tree/mainline/icons/zucchini |
+| وصف الصورة | اسم الصورة |
+|---|---|
+| acorn-squash | acorn-squash.svg |
+| adjuma-pepper | adjuma-pepper.svg |
+| aji-dulce-pepper | aji-dulce-pepper.svg |
+| aleppo-pepper | aleppo-pepper.svg |
+| almond | almond.svg |
+| anaheim-pepper | anaheim-pepper.svg |
+| apricot | apricot.svg |
+| arugula | arugula.svg |
+| asian-pear | asian-pear.svg |
+| asparagus | asparagus.svg |
+| atrichoke | atrichoke.svg |
+| banana-pepper | banana-pepper.svg |
+| barley | barley.svg |
+| basil | basil.svg |
+| beet | beet.svg |
+| belgian-endive | belgian-endive.svg |
+| bibb-lettuce | bibb-lettuce.svg |
+| bing-cherry | bing-cherry.svg |
+| birds-eye-chili | birds-eye-chili.svg |
+| bishops-crown-pepper | bishops-crown-pepper.svg |
+| black-habanero | black-habanero.svg |
+| black-prince-tomato | black-prince-tomato.svg |
+| black-salsify | black-salsify.svg |
+| blackberry | blackberry.svg |
+| blue-lake-bean | blue-lake-bean.svg |
+| blue-oyster | blue-oyster.svg |
+| blueberry | blueberry.svg |
+| bok-choy | bok-choy.svg |
+| borage | borage.svg |
+| brazilian-starfish-pepper | brazilian-starfish-pepper.svg |
+| broad-bean | broad-bean.svg |
+| broccoli | broccoli.svg |
+| brussel-sprout | brussel-sprout.svg |
+| butternut-squash | butternut-squash.svg |
+| california-poppy | california-poppy.svg |
+| cannabis | cannabis.svg |
+| cantaloupe | cantaloupe.svg |
+| carrot | carrot.svg |
+| cascabel-chili | cascabel-chili.svg |
+| cauliflower | cauliflower.svg |
+| cayenne-pepper | cayenne-pepper.svg |
+| celeriac-root | celeriac-root.svg |
+| celery | celery.svg |
+| chamomile | chamomile.svg |
+| chantrelle | chantrelle.svg |
+| cheongyang-pepper | cheongyang-pepper.svg |
+| cherokee-purple-tomato | cherokee-purple-tomato.svg |
+| cherry-bell-radish | cherry-bell-radish.svg |
+| cherry-stuffer-pepper | cherry-stuffer-pepper.svg |
+| cherry-tomato | cherry-tomato.svg |
+| chile-de-aborol-pepper | chile-de-aborol-pepper.svg |
+| cilantro | cilantro.svg |
+| cinnamon-cap | cinnamon-cap.svg |
+| claytonia | claytonia.svg |
+| collard-greens | collard-greens.svg |
+| corn-24px | corn-24px.svg |
+| corn-32px | corn-32px.svg |
+| corn-64px | corn-64px.svg |
+| corn | corn.svg |
+| cotton | cotton.svg |
+| cremini | cremini.svg |
+| cubanelle-pepper | cubanelle-pepper.svg |
+| cucumber | cucumber.svg |
+| curly-endive | curly-endive.svg |
+| curly-kale | curly-kale.svg |
+| dandelion | dandelion.svg |
+| datil-pepper | datil-pepper.svg |
+| delicata-squash | delicata-squash.svg |
+| diablito-pepper | diablito-pepper.svg |
+| dill | dill.svg |
+| dundicut-pepper | dundicut-pepper.svg |
+| echinacea | echinacea.svg |
+| eggplant | eggplant.svg |
+| facing-heaven-pepper | facing-heaven-pepper.svg |
+| fatilii-pepper | fatilii-pepper.svg |
+| fennel | fennel.svg |
+| french-breakfast-radish | french-breakfast-radish.svg |
+| fresno-pepper | fresno-pepper.svg |
+| fuji-apple | fuji-apple.svg |
+| gala-apple | gala-apple.svg |
+| galangal | galangal.svg |
+| garlic-chive | garlic-chive.svg |
+| garlic | garlic.svg |
+| generic-apple | generic-apple.svg |
+| generic-flower | generic-flower.svg |
+| generic-melon | generic-melon.svg |
+| generic-mushroom | generic-mushroom.svg |
+| generic-plant | generic-plant.svg |
+| german-chamomile | german-chamomile.svg |
+| ghost-pepper | ghost-pepper.svg |
+| ginger | ginger.svg |
+| golden-beet | golden-beet.svg |
+| golden-delicious-apple | golden-delicious-apple.svg |
+| granny-smith-apple | granny-smith-apple.svg |
+| green-anjou-pear | green-anjou-pear.svg |
+| green-bartlett-pear | green-bartlett-pear.svg |
+| green-bell-pepper | green-bell-pepper.svg |
+| green-birds-eye-chili | green-birds-eye-chili.svg |
+| green-cabbage | green-cabbage.svg |
+| green-onion | green-onion.svg |
+| green-serrano-pepper | green-serrano-pepper.svg |
+| green-tabasco-pepper | green-tabasco-pepper.svg |
+| green-zebra-tomato | green-zebra-tomato.svg |
+| guajillo-pepper | guajillo-pepper.svg |
+| habanero-pepper | habanero-pepper.svg |
+| hemp | hemp.svg |
+| hillbilly-tomato | hillbilly-tomato.svg |
+| honeydew | honeydew.svg |
+| hop | hop.svg |
+| hungarian-wax-pepper | hungarian-wax-pepper.svg |
+| iceberg | iceberg.svg |
+| icicle-radish | icicle-radish.svg |
+| indigo | indigo.svg |
+| jalapeno | jalapeno.svg |
+| japanese-yam | japanese-yam.svg |
+| kabocha-squash | kabocha-squash.svg |
+| kohlrabi | kohlrabi.svg |
+| lacianto-kale | lacianto-kale.svg |
+| lavender | lavender.svg |
+| leek | leek.svg |
+| lemon-balm | lemon-balm.svg |
+| lemon-drop-pepper | lemon-drop-pepper.svg |
+| lemon-verbena | lemon-verbena.svg |
+| lemongrass | lemongrass.svg |
+| lima-bean | lima-bean.svg |
+| lions-mane | lions-mane.svg |
+| loose-leaf-lettuce | loose-leaf-lettuce.svg |
+| lovage | lovage.svg |
+| madame-jeanette-pepper | madame-jeanette-pepper.svg |
+| majoram | majoram.svg |
+| malagueta-pepper | malagueta-pepper.svg |
+| marshmallow | marshmallow.svg |
+| medusa-pepper | medusa-pepper.svg |
+| mint | mint.svg |
+| money-tree | money-tree.svg |
+| mugwort | mugwort.svg |
+| napa-cabbage | napa-cabbage.svg |
+| nectratine | nectratine.svg |
+| oat | oat.svg |
+| okra | okra.svg |
+| onion-chive | onion-chive.svg |
+| orange-bell-pepper | orange-bell-pepper.svg |
+| orange-scotch-bonnet | orange-scotch-bonnet.svg |
+| oregano | oregano.svg |
+| ornamental-gourd | ornamental-gourd.svg |
+| parsley | parsley.svg |
+| parsnip | parsnip.svg |
+| pattypan-squash | pattypan-squash.svg |
+| peach | peach.svg |
+| peanut | peanut.svg |
+| peppadew-pepper | peppadew-pepper.svg |
+| pequin-pepper | pequin-pepper.svg |
+| peter-pepper | peter-pepper.svg |
+| Pristis pectinata | phylopic_03027e6f-bdae-4744-999a-62b427653bf3.svg |
+| Amphimachairodus | phylopic_033c9018-7b13-404f-b4d8-2ac716fdacc3.svg |
+| Neotragus pygmaeus | phylopic_0649c2fd-0b3d-4862-893d-fcb62141c9fc.svg |
+| Hippocampus bargibanti | phylopic_07f0b41f-b065-4083-a941-76fe202653d7.svg |
+| Vulpavus ovatus | phylopic_0a0a5a08-9b22-46aa-b668-9aee3974909b.svg |
+| Calyxdendrum ghodsiae | phylopic_0a387f2c-c926-4cfb-9825-101a4b92c8e6.svg |
+| Mammacyon ferocior | phylopic_0fde276a-17cd-40af-b513-cb1f8fa74527.svg |
+| pharaoh hounds | phylopic_1aacb8a2-fa2c-4498-80c4-865c289f3c47.svg |
+| Lutra congica | phylopic_2008d3bf-d4ad-43d5-b745-960e4d08c287.svg |
+| Anomalops katoptron | phylopic_20717691-b6c3-46cd-95b6-57ffb2804b0d.svg |
+| Theridion grallator | phylopic_2465d190-7880-4e25-9a09-ceed393600ff.svg |
+| Arctonyx hoevenii | phylopic_24ab32aa-2bfb-4bac-b287-a936e7015865.svg |
+| Schindleria brevipinguis | phylopic_2623946c-f0dc-41f9-bf78-591843ea2bbb.svg |
+| Ankylosaurus magniventris | phylopic_27b3da7c-e651-485a-97cd-b3bf8eebcd26.svg |
+| Triakis semifasciata | phylopic_2f81c74a-c1bb-4ff3-97a4-1a296e97544e.svg |
+| Zygophyseter varolai | phylopic_36596837-5c56-4e6f-b440-1cffe3051858.svg |
+| Hyainailouros sulzeri | phylopic_37294d8a-d1f3-4e9e-b13d-256b8af328ab.svg |
+| Paragale huerzeleri | phylopic_3b17ea49-46ab-4fa0-a4ca-0b3df3416a94.svg |
+| Phoneutria nigriventer | phylopic_46addd84-b0df-46f5-927d-eed804925afc.svg |
+| Eusmilus sicarius | phylopic_47272b47-af2c-4d4b-9315-61111c7071ad.svg |
+| Smilodon fatalis | phylopic_490d5b5c-c50c-44e0-8cc5-a9f55ddd0187.svg |
+| Smilodon populator | phylopic_4fd1c790-178d-4f00-a558-542e974ae6af.svg |
+| Lepidobatrachus laevis | phylopic_5b002d1b-2817-4656-8eb5-43ae8bc70ae0.svg |
+| Sansanosmilus palmidens | phylopic_5d128795-7987-4bd6-aabe-7f740f9b11ba.svg |
+| Parictis personi | phylopic_5e7d35ad-925b-4c32-941f-3080474ccbc3.svg |
+| Megachile pluto | phylopic_5f6e7a10-e6c6-439b-9196-d16ec227b1e7.svg |
+| Prohesperocyon wilsoni | phylopic_6cb37b30-5143-4f8a-bbbd-8cd42d0f7ad9.svg |
+| Gigantocypris agassizii | phylopic_6cb49c38-b676-4864-96e4-18c45297a1a3.svg |
+| Canini adoxus | phylopic_711ed196-8e6c-4a66-9490-cf6304950399.svg |
+| Bernese mountain dogs | phylopic_762af985-a7d4-40cb-ae63-4d773e66df5e.svg |
+| Galeocerdo cuvier | phylopic_7b549928-3b58-4a07-a9c7-82468386e1bb.svg |
+| Pseudocolochirus violaceus | phylopic_801aba52-b36c-4718-8820-8956ec6dc9fa.svg |
+| Eremitalpa granti | phylopic_86d6e19b-5c2d-48fd-8a33-ce48b9aa3a93.svg |
+| bloodhounds | phylopic_9b3fb808-b4ec-47c8-a4d5-0a836814817b.svg |
+| Crocuta spelaea spelaea | phylopic_9d2832fd-5b5a-4876-bbc5-ea0971079410.svg |
+| Melogale orientalis | phylopic_a0d410a7-2885-423f-b024-64181c13ce02.svg |
+| Tapuiasaurus macedoi | phylopic_b765d2b3-83df-483f-bbbb-e91002710de9.svg |
+| Weimaraners | phylopic_b9bd2274-1830-48e7-b080-2d4251afc0eb.svg |
+| Trachelophorus giraffa | phylopic_ba6cacff-1f80-4742-8ced-f65374eceba2.svg |
+| Tibetan terriers | phylopic_bb5c5816-a327-45bf-944b-e41a97ce6f30.svg |
+| Daphoenus hartshornianus | phylopic_bb9301d8-5caf-491c-8059-542f42a09e28.svg |
+| Galeorhinus galeus | phylopic_c7d84746-e93c-44ed-a694-e27c2db2b7e2.svg |
+| Gustafsonia cognita | phylopic_c9de10aa-5723-4d05-bb78-59e28a88bfef.svg |
+| Salamandra salamandra terrestris | phylopic_ca06b8eb-9b0d-41c8-9659-26ba728d5052.svg |
+| Meles thorali | phylopic_cda748c7-e738-4e20-8933-ed243783ccca.svg |
+| Felis lybica catus | phylopic_d5c7c8dd-e684-43af-a1fa-cacf03a47028.svg |
+| Barbourofelis fricki | phylopic_d9b43ce6-8b5c-4cc3-afde-9d5814cfa8fb.svg |
+| Panorpa communis | phylopic_f16a5238-c1e2-4849-add3-172c31ee9b45.svg |
+| pimento-pepper | pimento-pepper.svg |
+| pineapple-tomato | pineapple-tomato.svg |
+| pink-oyster | pink-oyster.svg |
+| plantain | plantain.svg |
+| plum | plum.svg |
+| poblano-pepper | poblano-pepper.svg |
+| pointed-cabbage | pointed-cabbage.svg |
+| porcino | porcino.svg |
+| portabello | portabello.svg |
+| psilocybin | psilocybin.svg |
+| pumpkin-24px | pumpkin-24px.svg |
+| pumpkin-32px | pumpkin-32px.svg |
+| pumpkin-64px | pumpkin-64px.svg |
+| pumpkin | pumpkin.svg |
+| purple-carrot | purple-carrot.svg |
+| purple-cauliflower | purple-cauliflower.svg |
+| purple-pod-bean | purple-pod-bean.svg |
+| purple-potato | purple-potato.svg |
+| radicchio | radicchio.svg |
+| rainbow-chard | rainbow-chard.svg |
+| rainier-cherry | rainier-cherry.svg |
+| raspberry | raspberry.svg |
+| red-anjou-pear | red-anjou-pear.svg |
+| red-bartlett-pear | red-bartlett-pear.svg |
+| red-bell-pepper | red-bell-pepper.svg |
+| red-cabbage | red-cabbage.svg |
+| red-carrot | red-carrot.svg |
+| red-chard | red-chard.svg |
+| red-curly-kale | red-curly-kale.svg |
+| red-giant-mustard | red-giant-mustard.svg |
+| red-gold-potato | red-gold-potato.svg |
+| red-kuri-squash | red-kuri-squash.svg |
+| red-onion | red-onion.svg |
+| red-pointed-cabbage | red-pointed-cabbage.svg |
+| red-russian-kale | red-russian-kale.svg |
+| red-savina-pepper | red-savina-pepper.svg |
+| red-scotch-bonnet | red-scotch-bonnet.svg |
+| red-serrano-pepper | red-serrano-pepper.svg |
+| red-tabasco-pepper | red-tabasco-pepper.svg |
+| rice | rice.svg |
+| rocoto-pepper | rocoto-pepper.svg |
+| romaine | romaine.svg |
+| rosemary | rosemary.svg |
+| runner-bean | runner-bean.svg |
+| russet-potato | russet-potato.svg |
+| rutabaga | rutabaga.svg |
+| rye | rye.svg |
+| sage | sage.svg |
+| salsify | salsify.svg |
+| santa-fe-grande-pepper | santa-fe-grande-pepper.svg |
+| savoy-cabbage | savoy-cabbage.svg |
+| shallot | shallot.svg |
+| shiitake | shiitake.svg |
+| shishito-pepper | shishito-pepper.svg |
+| siling-labuyo-pepper | siling-labuyo-pepper.svg |
+| snap-pea | snap-pea.svg |
+| sorghum-millet | sorghum-millet.svg |
+| soy-bean | soy-bean.svg |
+| spaghetti-squash | spaghetti-squash.svg |
+| spinach | spinach.svg |
+| spring-onion | spring-onion.svg |
+| st-johns-wort | st-johns-wort.svg |
+| stevia | stevia.svg |
+| strawberry | strawberry.svg |
+| striped-cavern-tomato | striped-cavern-tomato.svg |
+| sugar-cane | sugar-cane.svg |
+| sunflower | sunflower.svg |
+| sunray-tomato | sunray-tomato.svg |
+| sweet-italian-pepper | sweet-italian-pepper.svg |
+| sweet-potato | sweet-potato.svg |
+| swiss-chard | swiss-chard.svg |
+| taro | taro.svg |
+| thyme | thyme.svg |
+| tomatillo | tomatillo.svg |
+| tomato | tomato.svg |
+| trinidad-moruga-scorpion-pepper | trinidad-moruga-scorpion-pepper.svg |
+| trinidad-scorpion-butch-t-pepper | trinidad-scorpion-butch-t-pepper.svg |
+| trumpet | trumpet.svg |
+| tulsi | tulsi.svg |
+| turmeric | turmeric.svg |
+| turnip | turnip.svg |
+| watercress | watercress.svg |
+| watermelon-radish | watermelon-radish.svg |
+| watermelon | watermelon.svg |
+| wax-bean | wax-bean.svg |
+| wheat | wheat.svg |
+| white-button | white-button.svg |
+| white-carrot | white-carrot.svg |
+| white-onion | white-onion.svg |
+| white-oyster | white-oyster.svg |
+| wormwood | wormwood.svg |
+| yellow-bell-pepper | yellow-bell-pepper.svg |
+| yellow-carrot | yellow-carrot.svg |
+| yellow-cauliflower | yellow-cauliflower.svg |
+| yellow-onion | yellow-onion.svg |
+| yellow-oyster | yellow-oyster.svg |
+| yellow-scotch-bonnet | yellow-scotch-bonnet.svg |
+| yellow-squash | yellow-squash.svg |
+| youkon-gold-potato | youkon-gold-potato.svg |
+| zucchini | zucchini.svg |

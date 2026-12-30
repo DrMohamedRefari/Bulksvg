@@ -470,6 +470,206 @@
 | debian original | devicon_debian_debian-original.svg |
 | debian plain wordmark | devicon_debian_debian-plain-wordmark.svg |
 | debian plain | devicon_debian_debian-plain.svg |
+| delphi original | devicon_delphi_delphi-original.svg |
+| delphi plain | devicon_delphi_delphi-plain.svg |
+| denojs original wordmark | devicon_denojs_denojs-original-wordmark.svg |
+| denojs original | devicon_denojs_denojs-original.svg |
+| detaspace line wordmark | devicon_detaspace_detaspace-line-wordmark.svg |
+| detaspace line | devicon_detaspace_detaspace-line.svg |
+| detaspace original wordmark | devicon_detaspace_detaspace-original-wordmark.svg |
+| detaspace original | devicon_detaspace_detaspace-original.svg |
+| devicon line wordmark | devicon_devicon_devicon-line-wordmark.svg |
+| devicon line | devicon_devicon_devicon-line.svg |
+| devicon original wordmark | devicon_devicon_devicon-original-wordmark.svg |
+| devicon original | devicon_devicon_devicon-original.svg |
+| devicon plain wordmark | devicon_devicon_devicon-plain-wordmark.svg |
+| devicon plain | devicon_devicon_devicon-plain.svg |
+| digitalocean original wordmark | devicon_digitalocean_digitalocean-original-wordmark.svg |
+| digitalocean original | devicon_digitalocean_digitalocean-original.svg |
+| discloud original wordmark | devicon_discloud_discloud-original-wordmark.svg |
+| discloud original | devicon_discloud_discloud-original.svg |
+| discloud plain wordmark | devicon_discloud_discloud-plain-wordmark.svg |
+| discordjs original wordmark | devicon_discordjs_discordjs-original-wordmark.svg |
+| discordjs original | devicon_discordjs_discordjs-original.svg |
+| discordjs plain wordmark | devicon_discordjs_discordjs-plain-wordmark.svg |
+| discordjs plain | devicon_discordjs_discordjs-plain.svg |
+| django plain wordmark | devicon_django_django-plain-wordmark.svg |
+| django plain | devicon_django_django-plain.svg |
+| djangorest line wordmark | devicon_djangorest_djangorest-line-wordmark.svg |
+| djangorest line | devicon_djangorest_djangorest-line.svg |
+| djangorest original wordmark | devicon_djangorest_djangorest-original-wordmark.svg |
+| djangorest original | devicon_djangorest_djangorest-original.svg |
+| djangorest plain wordmark | devicon_djangorest_djangorest-plain-wordmark.svg |
+| djangorest plain | devicon_djangorest_djangorest-plain.svg |
+| docker original wordmark | devicon_docker_docker-original-wordmark.svg |
+| docker original | devicon_docker_docker-original.svg |
+| docker plain wordmark | devicon_docker_docker-plain-wordmark.svg |
+| docker plain | devicon_docker_docker-plain.svg |
+| doctrine line wordmark | devicon_doctrine_doctrine-line-wordmark.svg |
+| doctrine line | devicon_doctrine_doctrine-line.svg |
+| doctrine original wordmark | devicon_doctrine_doctrine-original-wordmark.svg |
+| doctrine original | devicon_doctrine_doctrine-original.svg |
+| doctrine plain wordmark | devicon_doctrine_doctrine-plain-wordmark.svg |
+| doctrine plain | devicon_doctrine_doctrine-plain.svg |
+| dot net original wordmark | devicon_dot-net_dot-net-original-wordmark.svg |
+| dot net original | devicon_dot-net_dot-net-original.svg |
+| dot net plain wordmark | devicon_dot-net_dot-net-plain-wordmark.svg |
+| dot net plain | devicon_dot-net_dot-net-plain.svg |
+| dotnetcore original | devicon_dotnetcore_dotnetcore-original.svg |
+| dotnetcore plain | devicon_dotnetcore_dotnetcore-plain.svg |
+| dovecot line | devicon_dovecot_dovecot-line.svg |
+| dovecot original | devicon_dovecot_dovecot-original.svg |
+| dovecot plain | devicon_dovecot_dovecot-plain.svg |
+| dreamweaver line | devicon_dreamweaver_dreamweaver-line.svg |
+| dreamweaver original | devicon_dreamweaver_dreamweaver-original.svg |
+| dreamweaver plain | devicon_dreamweaver_dreamweaver-plain.svg |
+| dropwizard original | devicon_dropwizard_dropwizard-original.svg |
+| dropwizard plain | devicon_dropwizard_dropwizard-plain.svg |
+| drupal original wordmark | devicon_drupal_drupal-original-wordmark.svg |
+| drupal original | devicon_drupal_drupal-original.svg |
+| drupal plain wordmark | devicon_drupal_drupal-plain-wordmark.svg |
+| drupal plain | devicon_drupal_drupal-plain.svg |
+| duckdb original | devicon_duckdb_duckdb-original.svg |
+| duckdb plain | devicon_duckdb_duckdb-plain.svg |
+| dyalog original | devicon_dyalog_dyalog-original.svg |
+| dyalog plain | devicon_dyalog_dyalog-plain.svg |
+| dynamodb original | devicon_dynamodb_dynamodb-original.svg |
+| dynamodb plain | devicon_dynamodb_dynamodb-plain.svg |
+| dynatrace line wordmark | devicon_dynatrace_dynatrace-line-wordmark.svg |
+| dynatrace line | devicon_dynatrace_dynatrace-line.svg |
+| dynatrace original wordmark | devicon_dynatrace_dynatrace-original-wordmark.svg |
+| dynatrace original | devicon_dynatrace_dynatrace-original.svg |
+| dynatrace plain wordmark | devicon_dynatrace_dynatrace-plain-wordmark.svg |
+| dynatrace plain | devicon_dynatrace_dynatrace-plain.svg |
+| eclipse original wordmark | devicon_eclipse_eclipse-original-wordmark.svg |
+| eclipse original | devicon_eclipse_eclipse-original.svg |
+| eclipse plain wordmark | devicon_eclipse_eclipse-plain-wordmark.svg |
+| eclipse plain | devicon_eclipse_eclipse-plain.svg |
+| ecto original wordmark | devicon_ecto_ecto-original-wordmark.svg |
+| ecto original | devicon_ecto_ecto-original.svg |
+| ecto plain wordmark | devicon_ecto_ecto-plain-wordmark.svg |
+| elasticsearch original wordmark | devicon_elasticsearch_elasticsearch-original-wordmark.svg |
+| elasticsearch original | devicon_elasticsearch_elasticsearch-original.svg |
+| elasticsearch plain wordmark | devicon_elasticsearch_elasticsearch-plain-wordmark.svg |
+| elasticsearch plain | devicon_elasticsearch_elasticsearch-plain.svg |
+| electron original wordmark | devicon_electron_electron-original-wordmark.svg |
+| electron original | devicon_electron_electron-original.svg |
+| eleventy original | devicon_eleventy_eleventy-original.svg |
+| eleventy plain | devicon_eleventy_eleventy-plain.svg |
+| elixir original wordmark | devicon_elixir_elixir-original-wordmark.svg |
+| elixir original | devicon_elixir_elixir-original.svg |
+| elixir plain wordmark | devicon_elixir_elixir-plain-wordmark.svg |
+| elixir plain | devicon_elixir_elixir-plain.svg |
+| elm original wordmark | devicon_elm_elm-original-wordmark.svg |
+| elm original | devicon_elm_elm-original.svg |
+| elm plain wordmark | devicon_elm_elm-plain-wordmark.svg |
+| elm plain | devicon_elm_elm-plain.svg |
+| emacs original | devicon_emacs_emacs-original.svg |
+| emailjs original wordmark | devicon_emailjs_emailjs-original-wordmark.svg |
+| emailjs original | devicon_emailjs_emailjs-original.svg |
+| emailjs plain wordmark | devicon_emailjs_emailjs-plain-wordmark.svg |
+| embeddedc original wordmark | devicon_embeddedc_embeddedc-original-wordmark.svg |
+| embeddedc original | devicon_embeddedc_embeddedc-original.svg |
+| embeddedc plain wordmark | devicon_embeddedc_embeddedc-plain-wordmark.svg |
+| embeddedc plain | devicon_embeddedc_embeddedc-plain.svg |
+| ember original wordmark | devicon_ember_ember-original-wordmark.svg |
+| ember original | devicon_ember_ember-original.svg |
+| ember plain | devicon_ember_ember-plain.svg |
+| entityframeworkcore line | devicon_entityframeworkcore_entityframeworkcore-line.svg |
+| entityframeworkcore original | devicon_entityframeworkcore_entityframeworkcore-original.svg |
+| entityframeworkcore plain | devicon_entityframeworkcore_entityframeworkcore-plain.svg |
+| envoy original wordmark | devicon_envoy_envoy-original-wordmark.svg |
+| envoy original | devicon_envoy_envoy-original.svg |
+| envoy plain wordmark | devicon_envoy_envoy-plain-wordmark.svg |
+| envoy plain | devicon_envoy_envoy-plain.svg |
+| erlang original wordmark | devicon_erlang_erlang-original-wordmark.svg |
+| erlang original | devicon_erlang_erlang-original.svg |
+| erlang plain wordmark | devicon_erlang_erlang-plain-wordmark.svg |
+| erlang plain | devicon_erlang_erlang-plain.svg |
+| eslint line wordmark | devicon_eslint_eslint-line-wordmark.svg |
+| eslint line | devicon_eslint_eslint-line.svg |
+| eslint original wordmark | devicon_eslint_eslint-original-wordmark.svg |
+| eslint original | devicon_eslint_eslint-original.svg |
+| eslint plain wordmark | devicon_eslint_eslint-plain-wordmark.svg |
+| eslint plain | devicon_eslint_eslint-plain.svg |
+| expo line wordmark | devicon_expo_expo-line-wordmark.svg |
+| expo line | devicon_expo_expo-line.svg |
+| expo original wordmark | devicon_expo_expo-original-wordmark.svg |
+| expo original | devicon_expo_expo-original.svg |
+| express original wordmark | devicon_express_express-original-wordmark.svg |
+| express original | devicon_express_express-original.svg |
+| facebook original | devicon_facebook_facebook-original.svg |
+| facebook plain | devicon_facebook_facebook-plain.svg |
+| fastapi original wordmark | devicon_fastapi_fastapi-original-wordmark.svg |
+| fastapi original | devicon_fastapi_fastapi-original.svg |
+| fastify original wordmark | devicon_fastify_fastify-original-wordmark.svg |
+| fastify original | devicon_fastify_fastify-original.svg |
+| fastify plain wordmark | devicon_fastify_fastify-plain-wordmark.svg |
+| fastify plain | devicon_fastify_fastify-plain.svg |
+| faunadb line wordmark | devicon_faunadb_faunadb-line-wordmark.svg |
+| faunadb line | devicon_faunadb_faunadb-line.svg |
+| faunadb original wordmark | devicon_faunadb_faunadb-original-wordmark.svg |
+| faunadb original | devicon_faunadb_faunadb-original.svg |
+| feathersjs original | devicon_feathersjs_feathersjs-original.svg |
+| fedora original | devicon_fedora_fedora-original.svg |
+| fedora plain | devicon_fedora_fedora-plain.svg |
+| fiber line | devicon_fiber_fiber-line.svg |
+| fiber original | devicon_fiber_fiber-original.svg |
+| fiber plain | devicon_fiber_fiber-plain.svg |
+| figma original | devicon_figma_figma-original.svg |
+| figma plain | devicon_figma_figma-plain.svg |
+| filamentphp original | devicon_filamentphp_filamentphp-original.svg |
+| filezilla line wordmark | devicon_filezilla_filezilla-line-wordmark.svg |
+| filezilla line | devicon_filezilla_filezilla-line.svg |
+| filezilla original wordmark | devicon_filezilla_filezilla-original-wordmark.svg |
+| filezilla original | devicon_filezilla_filezilla-original.svg |
+| filezilla plain wordmark | devicon_filezilla_filezilla-plain-wordmark.svg |
+| filezilla plain | devicon_filezilla_filezilla-plain.svg |
+| firebase line wordmark | devicon_firebase_firebase-line-wordmark.svg |
+| firebase line | devicon_firebase_firebase-line.svg |
+| firebase original wordmark | devicon_firebase_firebase-original-wordmark.svg |
+| firebase original | devicon_firebase_firebase-original.svg |
+| firebase plain wordmark | devicon_firebase_firebase-plain-wordmark.svg |
+| firebase plain | devicon_firebase_firebase-plain.svg |
+| firebird original | devicon_firebird_firebird-original.svg |
+| firebird plain | devicon_firebird_firebird-plain.svg |
+| firefox original wordmark | devicon_firefox_firefox-original-wordmark.svg |
+| firefox original | devicon_firefox_firefox-original.svg |
+| firefox plain wordmark | devicon_firefox_firefox-plain-wordmark.svg |
+| firefox plain | devicon_firefox_firefox-plain.svg |
+| fish original | devicon_fish_fish-original.svg |
+| fish plain | devicon_fish_fish-plain.svg |
+| flask original wordmark | devicon_flask_flask-original-wordmark.svg |
+| flask original | devicon_flask_flask-original.svg |
+| flutter original | devicon_flutter_flutter-original.svg |
+| flutter plain | devicon_flutter_flutter-plain.svg |
+| flyway original wordmark | devicon_flyway_flyway-original-wordmark.svg |
+| flyway original | devicon_flyway_flyway-original.svg |
+| forgejo line wordmark | devicon_forgejo_forgejo-line-wordmark.svg |
+| forgejo line | devicon_forgejo_forgejo-line.svg |
+| forgejo original wordmark | devicon_forgejo_forgejo-original-wordmark.svg |
+| forgejo original | devicon_forgejo_forgejo-original.svg |
+| forgejo plain wordmark | devicon_forgejo_forgejo-plain-wordmark.svg |
+| forgejo plain | devicon_forgejo_forgejo-plain.svg |
+| fortran original | devicon_fortran_fortran-original.svg |
+| foundation original wordmark | devicon_foundation_foundation-original-wordmark.svg |
+| foundation original | devicon_foundation_foundation-original.svg |
+| foundation plain wordmark | devicon_foundation_foundation-plain-wordmark.svg |
+| foundation plain | devicon_foundation_foundation-plain.svg |
+| framework7 original wordmark | devicon_framework7_framework7-original-wordmark.svg |
+| framework7 original | devicon_framework7_framework7-original.svg |
+| frankenphp original wordmark | devicon_frankenphp_frankenphp-original-wordmark.svg |
+| frankenphp original | devicon_frankenphp_frankenphp-original.svg |
+| frankenphp plain wordmark | devicon_frankenphp_frankenphp-plain-wordmark.svg |
+| frankenphp plain | devicon_frankenphp_frankenphp-plain.svg |
+| fsharp original | devicon_fsharp_fsharp-original.svg |
+| fsharp plain | devicon_fsharp_fsharp-plain.svg |
+| fusion original | devicon_fusion_fusion-original.svg |
+| fusion plain | devicon_fusion_fusion-plain.svg |
+| gardener line | devicon_gardener_gardener-line.svg |
+| gardener original | devicon_gardener_gardener-original.svg |
+| gardener plain | devicon_gardener_gardener-plain.svg |
+| gatling line wordmark | devicon_gatling_gatling-line-wordmark.svg |
 | diablito-pepper | diablito-pepper.svg |
 | dill | dill.svg |
 | dundicut-pepper | dundicut-pepper.svg |

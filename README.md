@@ -6199,6 +6199,184 @@
 | read (skoll) | gameicons_skoll_read.svg |
 | retro controller (skoll) | gameicons_skoll_retro-controller.svg |
 | revolver (skoll) | gameicons_skoll_revolver.svg |
+| sea creature (skoll) | gameicons_skoll_sea-creature.svg |
+| shield disabled (skoll) | gameicons_skoll_shield-disabled.svg |
+| siege ram (skoll) | gameicons_skoll_siege-ram.svg |
+| sight disabled (skoll) | gameicons_skoll_sight-disabled.svg |
+| siren (skoll) | gameicons_skoll_siren.svg |
+| skeleton (skoll) | gameicons_skoll_skeleton.svg |
+| smartphone (skoll) | gameicons_skoll_smartphone.svg |
+| solar power (skoll) | gameicons_skoll_solar-power.svg |
+| sound waves (skoll) | gameicons_skoll_sound-waves.svg |
+| spades (skoll) | gameicons_skoll_spades.svg |
+| spectre m4 (skoll) | gameicons_skoll_spectre-m4.svg |
+| spiked ball (skoll) | gameicons_skoll_spiked-ball.svg |
+| spiked bat (skoll) | gameicons_skoll_spiked-bat.svg |
+| spinning top (skoll) | gameicons_skoll_spinning-top.svg |
+| spotted bug (skoll) | gameicons_skoll_spotted-bug.svg |
+| stahlhelm (skoll) | gameicons_skoll_stahlhelm.svg |
+| steel claws (skoll) | gameicons_skoll_steel-claws.svg |
+| steel door (skoll) | gameicons_skoll_steel-door.svg |
+| steyr aug (skoll) | gameicons_skoll_steyr-aug.svg |
+| stick grenade (skoll) | gameicons_skoll_stick-grenade.svg |
+| stiletto (skoll) | gameicons_skoll_stiletto.svg |
+| stopwatch (skoll) | gameicons_skoll_stopwatch.svg |
+| swirled shell (skoll) | gameicons_skoll_swirled-shell.svg |
+| switchblade (skoll) | gameicons_skoll_switchblade.svg |
+| tablet (skoll) | gameicons_skoll_tablet.svg |
+| talk (skoll) | gameicons_skoll_talk.svg |
+| tank tread (skoll) | gameicons_skoll_tank-tread.svg |
+| tec 9 (skoll) | gameicons_skoll_tec-9.svg |
+| telescopic baton (skoll) | gameicons_skoll_telescopic-baton.svg |
+| teller mine (skoll) | gameicons_skoll_teller-mine.svg |
+| thompson m1 (skoll) | gameicons_skoll_thompson-m1.svg |
+| thompson m1928 (skoll) | gameicons_skoll_thompson-m1928.svg |
+| topaz (skoll) | gameicons_skoll_topaz.svg |
+| trench body armor (skoll) | gameicons_skoll_trench-body-armor.svg |
+| trench knife (skoll) | gameicons_skoll_trench-knife.svg |
+| trench spade (skoll) | gameicons_skoll_trench-spade.svg |
+| troll (skoll) | gameicons_skoll_troll.svg |
+| walther ppk (skoll) | gameicons_skoll_walther-ppk.svg |
+| winchester rifle (skoll) | gameicons_skoll_winchester-rifle.svg |
+| wooden helmet (skoll) | gameicons_skoll_wooden-helmet.svg |
+| zeppelin (skoll) | gameicons_skoll_zeppelin.svg |
+| bear face (sparker) | gameicons_sparker_bear-face.svg |
+| digital trace (spencerdub) | gameicons_spencerdub_digital-trace.svg |
+| potion of madness (starseeker) | gameicons_starseeker_potion-of-madness.svg |
+| infinity (various-artists) | gameicons_various-artists_infinity.svg |
+| salmon (various-artists) | gameicons_various-artists_salmon.svg |
+| abstract 001 (viscious-speed) | gameicons_viscious-speed_abstract-001.svg |
+| abstract 002 (viscious-speed) | gameicons_viscious-speed_abstract-002.svg |
+| abstract 003 (viscious-speed) | gameicons_viscious-speed_abstract-003.svg |
+| abstract 004 (viscious-speed) | gameicons_viscious-speed_abstract-004.svg |
+| abstract 005 (viscious-speed) | gameicons_viscious-speed_abstract-005.svg |
+| abstract 006 (viscious-speed) | gameicons_viscious-speed_abstract-006.svg |
+| abstract 007 (viscious-speed) | gameicons_viscious-speed_abstract-007.svg |
+| abstract 008 (viscious-speed) | gameicons_viscious-speed_abstract-008.svg |
+| abstract 009 (viscious-speed) | gameicons_viscious-speed_abstract-009.svg |
+| abstract 010 (viscious-speed) | gameicons_viscious-speed_abstract-010.svg |
+| abstract 011 (viscious-speed) | gameicons_viscious-speed_abstract-011.svg |
+| abstract 012 (viscious-speed) | gameicons_viscious-speed_abstract-012.svg |
+| abstract 013 (viscious-speed) | gameicons_viscious-speed_abstract-013.svg |
+| abstract 014 (viscious-speed) | gameicons_viscious-speed_abstract-014.svg |
+| abstract 015 (viscious-speed) | gameicons_viscious-speed_abstract-015.svg |
+| abstract 016 (viscious-speed) | gameicons_viscious-speed_abstract-016.svg |
+| abstract 017 (viscious-speed) | gameicons_viscious-speed_abstract-017.svg |
+| abstract 018 (viscious-speed) | gameicons_viscious-speed_abstract-018.svg |
+| abstract 019 (viscious-speed) | gameicons_viscious-speed_abstract-019.svg |
+| abstract 020 (viscious-speed) | gameicons_viscious-speed_abstract-020.svg |
+| abstract 021 (viscious-speed) | gameicons_viscious-speed_abstract-021.svg |
+| abstract 022 (viscious-speed) | gameicons_viscious-speed_abstract-022.svg |
+| abstract 023 (viscious-speed) | gameicons_viscious-speed_abstract-023.svg |
+| abstract 024 (viscious-speed) | gameicons_viscious-speed_abstract-024.svg |
+| abstract 025 (viscious-speed) | gameicons_viscious-speed_abstract-025.svg |
+| abstract 026 (viscious-speed) | gameicons_viscious-speed_abstract-026.svg |
+| abstract 027 (viscious-speed) | gameicons_viscious-speed_abstract-027.svg |
+| abstract 028 (viscious-speed) | gameicons_viscious-speed_abstract-028.svg |
+| abstract 029 (viscious-speed) | gameicons_viscious-speed_abstract-029.svg |
+| abstract 030 (viscious-speed) | gameicons_viscious-speed_abstract-030.svg |
+| abstract 031 (viscious-speed) | gameicons_viscious-speed_abstract-031.svg |
+| abstract 032 (viscious-speed) | gameicons_viscious-speed_abstract-032.svg |
+| abstract 033 (viscious-speed) | gameicons_viscious-speed_abstract-033.svg |
+| abstract 034 (viscious-speed) | gameicons_viscious-speed_abstract-034.svg |
+| abstract 035 (viscious-speed) | gameicons_viscious-speed_abstract-035.svg |
+| abstract 036 (viscious-speed) | gameicons_viscious-speed_abstract-036.svg |
+| abstract 037 (viscious-speed) | gameicons_viscious-speed_abstract-037.svg |
+| abstract 038 (viscious-speed) | gameicons_viscious-speed_abstract-038.svg |
+| abstract 039 (viscious-speed) | gameicons_viscious-speed_abstract-039.svg |
+| abstract 040 (viscious-speed) | gameicons_viscious-speed_abstract-040.svg |
+| abstract 041 (viscious-speed) | gameicons_viscious-speed_abstract-041.svg |
+| abstract 042 (viscious-speed) | gameicons_viscious-speed_abstract-042.svg |
+| abstract 043 (viscious-speed) | gameicons_viscious-speed_abstract-043.svg |
+| abstract 044 (viscious-speed) | gameicons_viscious-speed_abstract-044.svg |
+| abstract 045 (viscious-speed) | gameicons_viscious-speed_abstract-045.svg |
+| abstract 046 (viscious-speed) | gameicons_viscious-speed_abstract-046.svg |
+| abstract 047 (viscious-speed) | gameicons_viscious-speed_abstract-047.svg |
+| abstract 048 (viscious-speed) | gameicons_viscious-speed_abstract-048.svg |
+| abstract 049 (viscious-speed) | gameicons_viscious-speed_abstract-049.svg |
+| abstract 050 (viscious-speed) | gameicons_viscious-speed_abstract-050.svg |
+| abstract 051 (viscious-speed) | gameicons_viscious-speed_abstract-051.svg |
+| abstract 052 (viscious-speed) | gameicons_viscious-speed_abstract-052.svg |
+| abstract 053 (viscious-speed) | gameicons_viscious-speed_abstract-053.svg |
+| abstract 054 (viscious-speed) | gameicons_viscious-speed_abstract-054.svg |
+| abstract 055 (viscious-speed) | gameicons_viscious-speed_abstract-055.svg |
+| abstract 056 (viscious-speed) | gameicons_viscious-speed_abstract-056.svg |
+| abstract 057 (viscious-speed) | gameicons_viscious-speed_abstract-057.svg |
+| abstract 058 (viscious-speed) | gameicons_viscious-speed_abstract-058.svg |
+| abstract 059 (viscious-speed) | gameicons_viscious-speed_abstract-059.svg |
+| abstract 060 (viscious-speed) | gameicons_viscious-speed_abstract-060.svg |
+| abstract 061 (viscious-speed) | gameicons_viscious-speed_abstract-061.svg |
+| abstract 062 (viscious-speed) | gameicons_viscious-speed_abstract-062.svg |
+| abstract 063 (viscious-speed) | gameicons_viscious-speed_abstract-063.svg |
+| abstract 064 (viscious-speed) | gameicons_viscious-speed_abstract-064.svg |
+| abstract 065 (viscious-speed) | gameicons_viscious-speed_abstract-065.svg |
+| abstract 066 (viscious-speed) | gameicons_viscious-speed_abstract-066.svg |
+| abstract 067 (viscious-speed) | gameicons_viscious-speed_abstract-067.svg |
+| abstract 068 (viscious-speed) | gameicons_viscious-speed_abstract-068.svg |
+| abstract 069 (viscious-speed) | gameicons_viscious-speed_abstract-069.svg |
+| abstract 070 (viscious-speed) | gameicons_viscious-speed_abstract-070.svg |
+| abstract 071 (viscious-speed) | gameicons_viscious-speed_abstract-071.svg |
+| abstract 072 (viscious-speed) | gameicons_viscious-speed_abstract-072.svg |
+| abstract 073 (viscious-speed) | gameicons_viscious-speed_abstract-073.svg |
+| abstract 074 (viscious-speed) | gameicons_viscious-speed_abstract-074.svg |
+| abstract 075 (viscious-speed) | gameicons_viscious-speed_abstract-075.svg |
+| abstract 076 (viscious-speed) | gameicons_viscious-speed_abstract-076.svg |
+| abstract 077 (viscious-speed) | gameicons_viscious-speed_abstract-077.svg |
+| abstract 078 (viscious-speed) | gameicons_viscious-speed_abstract-078.svg |
+| abstract 079 (viscious-speed) | gameicons_viscious-speed_abstract-079.svg |
+| abstract 080 (viscious-speed) | gameicons_viscious-speed_abstract-080.svg |
+| abstract 081 (viscious-speed) | gameicons_viscious-speed_abstract-081.svg |
+| abstract 082 (viscious-speed) | gameicons_viscious-speed_abstract-082.svg |
+| abstract 083 (viscious-speed) | gameicons_viscious-speed_abstract-083.svg |
+| abstract 084 (viscious-speed) | gameicons_viscious-speed_abstract-084.svg |
+| abstract 085 (viscious-speed) | gameicons_viscious-speed_abstract-085.svg |
+| abstract 086 (viscious-speed) | gameicons_viscious-speed_abstract-086.svg |
+| abstract 087 (viscious-speed) | gameicons_viscious-speed_abstract-087.svg |
+| abstract 088 (viscious-speed) | gameicons_viscious-speed_abstract-088.svg |
+| abstract 089 (viscious-speed) | gameicons_viscious-speed_abstract-089.svg |
+| abstract 090 (viscious-speed) | gameicons_viscious-speed_abstract-090.svg |
+| abstract 091 (viscious-speed) | gameicons_viscious-speed_abstract-091.svg |
+| abstract 092 (viscious-speed) | gameicons_viscious-speed_abstract-092.svg |
+| abstract 093 (viscious-speed) | gameicons_viscious-speed_abstract-093.svg |
+| abstract 094 (viscious-speed) | gameicons_viscious-speed_abstract-094.svg |
+| abstract 095 (viscious-speed) | gameicons_viscious-speed_abstract-095.svg |
+| abstract 096 (viscious-speed) | gameicons_viscious-speed_abstract-096.svg |
+| abstract 097 (viscious-speed) | gameicons_viscious-speed_abstract-097.svg |
+| abstract 098 (viscious-speed) | gameicons_viscious-speed_abstract-098.svg |
+| abstract 099 (viscious-speed) | gameicons_viscious-speed_abstract-099.svg |
+| abstract 100 (viscious-speed) | gameicons_viscious-speed_abstract-100.svg |
+| abstract 101 (viscious-speed) | gameicons_viscious-speed_abstract-101.svg |
+| abstract 102 (viscious-speed) | gameicons_viscious-speed_abstract-102.svg |
+| abstract 103 (viscious-speed) | gameicons_viscious-speed_abstract-103.svg |
+| abstract 104 (viscious-speed) | gameicons_viscious-speed_abstract-104.svg |
+| abstract 105 (viscious-speed) | gameicons_viscious-speed_abstract-105.svg |
+| abstract 106 (viscious-speed) | gameicons_viscious-speed_abstract-106.svg |
+| abstract 107 (viscious-speed) | gameicons_viscious-speed_abstract-107.svg |
+| abstract 108 (viscious-speed) | gameicons_viscious-speed_abstract-108.svg |
+| abstract 109 (viscious-speed) | gameicons_viscious-speed_abstract-109.svg |
+| abstract 110 (viscious-speed) | gameicons_viscious-speed_abstract-110.svg |
+| abstract 111 (viscious-speed) | gameicons_viscious-speed_abstract-111.svg |
+| abstract 112 (viscious-speed) | gameicons_viscious-speed_abstract-112.svg |
+| abstract 113 (viscious-speed) | gameicons_viscious-speed_abstract-113.svg |
+| abstract 114 (viscious-speed) | gameicons_viscious-speed_abstract-114.svg |
+| abstract 115 (viscious-speed) | gameicons_viscious-speed_abstract-115.svg |
+| abstract 116 (viscious-speed) | gameicons_viscious-speed_abstract-116.svg |
+| abstract 117 (viscious-speed) | gameicons_viscious-speed_abstract-117.svg |
+| abstract 118 (viscious-speed) | gameicons_viscious-speed_abstract-118.svg |
+| abstract 119 (viscious-speed) | gameicons_viscious-speed_abstract-119.svg |
+| abstract 120 (viscious-speed) | gameicons_viscious-speed_abstract-120.svg |
+| abstract 121 (viscious-speed) | gameicons_viscious-speed_abstract-121.svg |
+| black book (willdabeast) | gameicons_willdabeast_black-book.svg |
+| chain lightning (willdabeast) | gameicons_willdabeast_chain-lightning.svg |
+| chain mail (willdabeast) | gameicons_willdabeast_chain-mail.svg |
+| gold bar (willdabeast) | gameicons_willdabeast_gold-bar.svg |
+| orb wand (willdabeast) | gameicons_willdabeast_orb-wand.svg |
+| round shield (willdabeast) | gameicons_willdabeast_round-shield.svg |
+| white book (willdabeast) | gameicons_willdabeast_white-book.svg |
+| skull with syringe (zajkonur) | gameicons_zajkonur_skull-with-syringe.svg |
+| violin (zajkonur) | gameicons_zajkonur_violin.svg |
+| heart minus (zeromancer) | gameicons_zeromancer_heart-minus.svg |
+| heart plus (zeromancer) | gameicons_zeromancer_heart-plus.svg |
 | garlic-chive | garlic-chive.svg |
 | garlic | garlic.svg |
 | generic-apple | generic-apple.svg |

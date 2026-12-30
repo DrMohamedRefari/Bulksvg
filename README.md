@@ -4399,6 +4399,206 @@
 | warehouse (delapouite) | gameicons_delapouite_warehouse.svg |
 | warhammer (delapouite) | gameicons_delapouite_warhammer.svg |
 | warlock eye (delapouite) | gameicons_delapouite_warlock-eye.svg |
+| warlock hood (delapouite) | gameicons_delapouite_warlock-hood.svg |
+| warp pipe (delapouite) | gameicons_delapouite_warp-pipe.svg |
+| washing machine (delapouite) | gameicons_delapouite_washing-machine.svg |
+| watch (delapouite) | gameicons_delapouite_watch.svg |
+| watchtower (delapouite) | gameicons_delapouite_watchtower.svg |
+| water bottle (delapouite) | gameicons_delapouite_water-bottle.svg |
+| water diviner stick (delapouite) | gameicons_delapouite_water-diviner-stick.svg |
+| water flask (delapouite) | gameicons_delapouite_water-flask.svg |
+| water fountain (delapouite) | gameicons_delapouite_water-fountain.svg |
+| water gallon (delapouite) | gameicons_delapouite_water-gallon.svg |
+| water gun (delapouite) | gameicons_delapouite_water-gun.svg |
+| water polo (delapouite) | gameicons_delapouite_water-polo.svg |
+| water recycling (delapouite) | gameicons_delapouite_water-recycling.svg |
+| water tank (delapouite) | gameicons_delapouite_water-tank.svg |
+| water tower (delapouite) | gameicons_delapouite_water-tower.svg |
+| waterfall (delapouite) | gameicons_delapouite_waterfall.svg |
+| watering can (delapouite) | gameicons_delapouite_watering-can.svg |
+| watermelon (delapouite) | gameicons_delapouite_watermelon.svg |
+| waterskin (delapouite) | gameicons_delapouite_waterskin.svg |
+| wave surfer (delapouite) | gameicons_delapouite_wave-surfer.svg |
+| wax tablet (delapouite) | gameicons_delapouite_wax-tablet.svg |
+| weight lifting down (delapouite) | gameicons_delapouite_weight-lifting-down.svg |
+| weight lifting up (delapouite) | gameicons_delapouite_weight-lifting-up.svg |
+| weight scale (delapouite) | gameicons_delapouite_weight-scale.svg |
+| weight (delapouite) | gameicons_delapouite_weight.svg |
+| well (delapouite) | gameicons_delapouite_well.svg |
+| western hat (delapouite) | gameicons_delapouite_western-hat.svg |
+| whale tail (delapouite) | gameicons_delapouite_whale-tail.svg |
+| wheelbarrow (delapouite) | gameicons_delapouite_wheelbarrow.svg |
+| whisk (delapouite) | gameicons_delapouite_whisk.svg |
+| whistle (delapouite) | gameicons_delapouite_whistle.svg |
+| wifi router (delapouite) | gameicons_delapouite_wifi-router.svg |
+| wind turbine (delapouite) | gameicons_delapouite_wind-turbine.svg |
+| windmill (delapouite) | gameicons_delapouite_windmill.svg |
+| window bars (delapouite) | gameicons_delapouite_window-bars.svg |
+| window (delapouite) | gameicons_delapouite_window.svg |
+| windpump (delapouite) | gameicons_delapouite_windpump.svg |
+| windsock (delapouite) | gameicons_delapouite_windsock.svg |
+| wine bottle (delapouite) | gameicons_delapouite_wine-bottle.svg |
+| winged scepter (delapouite) | gameicons_delapouite_winged-scepter.svg |
+| winter gloves (delapouite) | gameicons_delapouite_winter-gloves.svg |
+| winter hat (delapouite) | gameicons_delapouite_winter-hat.svg |
+| wire coil (delapouite) | gameicons_delapouite_wire-coil.svg |
+| wireframe globe (delapouite) | gameicons_delapouite_wireframe-globe.svg |
+| wisdom (delapouite) | gameicons_delapouite_wisdom.svg |
+| wizard face (delapouite) | gameicons_delapouite_wizard-face.svg |
+| wolverine claws (delapouite) | gameicons_delapouite_wolverine-claws.svg |
+| woman elf face (delapouite) | gameicons_delapouite_woman-elf-face.svg |
+| wood beam (delapouite) | gameicons_delapouite_wood-beam.svg |
+| wood cabin (delapouite) | gameicons_delapouite_wood-cabin.svg |
+| wood canoe (delapouite) | gameicons_delapouite_wood-canoe.svg |
+| wood club (delapouite) | gameicons_delapouite_wood-club.svg |
+| wood frame (delapouite) | gameicons_delapouite_wood-frame.svg |
+| wood pile (delapouite) | gameicons_delapouite_wood-pile.svg |
+| wood stick (delapouite) | gameicons_delapouite_wood-stick.svg |
+| wooden chair (delapouite) | gameicons_delapouite_wooden-chair.svg |
+| wooden clogs (delapouite) | gameicons_delapouite_wooden-clogs.svg |
+| wooden crate (delapouite) | gameicons_delapouite_wooden-crate.svg |
+| wooden pegleg (delapouite) | gameicons_delapouite_wooden-pegleg.svg |
+| wooden pier (delapouite) | gameicons_delapouite_wooden-pier.svg |
+| wool (delapouite) | gameicons_delapouite_wool.svg |
+| worms (delapouite) | gameicons_delapouite_worms.svg |
+| xylophone (delapouite) | gameicons_delapouite_xylophone.svg |
+| yarn (delapouite) | gameicons_delapouite_yarn.svg |
+| yin yang (delapouite) | gameicons_delapouite_yin-yang.svg |
+| yunluo (delapouite) | gameicons_delapouite_yunluo.svg |
+| z brick (delapouite) | gameicons_delapouite_z-brick.svg |
+| zat gun (delapouite) | gameicons_delapouite_zat-gun.svg |
+| zigzag hieroglyph (delapouite) | gameicons_delapouite_zigzag-hieroglyph.svg |
+| zipper (delapouite) | gameicons_delapouite_zipper.svg |
+| card discard (faithtoken) | gameicons_faithtoken_card-discard.svg |
+| card draw (faithtoken) | gameicons_faithtoken_card-draw.svg |
+| card pick (faithtoken) | gameicons_faithtoken_card-pick.svg |
+| card random (faithtoken) | gameicons_faithtoken_card-random.svg |
+| dragon head (faithtoken) | gameicons_faithtoken_dragon-head.svg |
+| forward sun (faithtoken) | gameicons_faithtoken_forward-sun.svg |
+| minerals (faithtoken) | gameicons_faithtoken_minerals.svg |
+| nautilus shell (faithtoken) | gameicons_faithtoken_nautilus-shell.svg |
+| ninja star (faithtoken) | gameicons_faithtoken_ninja-star.svg |
+| ore (faithtoken) | gameicons_faithtoken_ore.svg |
+| dodge (felbrigg) | gameicons_felbrigg_dodge.svg |
+| overhead (felbrigg) | gameicons_felbrigg_overhead.svg |
+| sideswipe (felbrigg) | gameicons_felbrigg_sideswipe.svg |
+| thrust (felbrigg) | gameicons_felbrigg_thrust.svg |
+| underhand (felbrigg) | gameicons_felbrigg_underhand.svg |
+| fingers crossed (generalace135) | gameicons_generalace135_fingers-crossed.svg |
+| shepherds crook (generalace135) | gameicons_generalace135_shepherds-crook.svg |
+| pause button (guard13007) | gameicons_guard13007_pause-button.svg |
+| play button (guard13007) | gameicons_guard13007_play-button.svg |
+| soda can (guard13007) | gameicons_guard13007_soda-can.svg |
+| catapult (heavenly-dog) | gameicons_heavenly-dog_catapult.svg |
+| defensive wall (heavenly-dog) | gameicons_heavenly-dog_defensive-wall.svg |
+| pistol gun (john-colburn) | gameicons_john-colburn_pistol-gun.svg |
+| paper (john-redman) | gameicons_john-redman_paper.svg |
+| rock (john-redman) | gameicons_john-redman_rock.svg |
+| scissors (john-redman) | gameicons_john-redman_scissors.svg |
+| dwarf helmet (kier-heyl) | gameicons_kier-heyl_dwarf-helmet.svg |
+| dwarf king (kier-heyl) | gameicons_kier-heyl_dwarf-king.svg |
+| elf helmet (kier-heyl) | gameicons_kier-heyl_elf-helmet.svg |
+| ace (lorc) | gameicons_lorc_ace.svg |
+| acid blob (lorc) | gameicons_lorc_acid-blob.svg |
+| acorn (lorc) | gameicons_lorc_acorn.svg |
+| aerial signal (lorc) | gameicons_lorc_aerial-signal.svg |
+| aerodynamic harpoon (lorc) | gameicons_lorc_aerodynamic-harpoon.svg |
+| aerosol (lorc) | gameicons_lorc_aerosol.svg |
+| afterburn (lorc) | gameicons_lorc_afterburn.svg |
+| air zigzag (lorc) | gameicons_lorc_air-zigzag.svg |
+| alien fire (lorc) | gameicons_lorc_alien-fire.svg |
+| alien skull (lorc) | gameicons_lorc_alien-skull.svg |
+| alien stare (lorc) | gameicons_lorc_alien-stare.svg |
+| all for one (lorc) | gameicons_lorc_all-for-one.svg |
+| alligator clip (lorc) | gameicons_lorc_alligator-clip.svg |
+| ammonite fossil (lorc) | gameicons_lorc_ammonite-fossil.svg |
+| ammonite (lorc) | gameicons_lorc_ammonite.svg |
+| anatomy (lorc) | gameicons_lorc_anatomy.svg |
+| anchor (lorc) | gameicons_lorc_anchor.svg |
+| android mask (lorc) | gameicons_lorc_android-mask.svg |
+| andromeda chain (lorc) | gameicons_lorc_andromeda-chain.svg |
+| angel outfit (lorc) | gameicons_lorc_angel-outfit.svg |
+| angel wings (lorc) | gameicons_lorc_angel-wings.svg |
+| angler fish (lorc) | gameicons_lorc_angler-fish.svg |
+| angular spider (lorc) | gameicons_lorc_angular-spider.svg |
+| animal skull (lorc) | gameicons_lorc_animal-skull.svg |
+| ankh (lorc) | gameicons_lorc_ankh.svg |
+| anthem (lorc) | gameicons_lorc_anthem.svg |
+| anvil impact (lorc) | gameicons_lorc_anvil-impact.svg |
+| anvil (lorc) | gameicons_lorc_anvil.svg |
+| apple maggot (lorc) | gameicons_lorc_apple-maggot.svg |
+| apple seeds (lorc) | gameicons_lorc_apple-seeds.svg |
+| archery target (lorc) | gameicons_lorc_archery-target.svg |
+| architect mask (lorc) | gameicons_lorc_architect-mask.svg |
+| arcing bolt (lorc) | gameicons_lorc_arcing-bolt.svg |
+| armadillo tail (lorc) | gameicons_lorc_armadillo-tail.svg |
+| armor vest (lorc) | gameicons_lorc_armor-vest.svg |
+| armoured shell (lorc) | gameicons_lorc_armoured-shell.svg |
+| arrow cluster (lorc) | gameicons_lorc_arrow-cluster.svg |
+| arrow dunk (lorc) | gameicons_lorc_arrow-dunk.svg |
+| arrow flights (lorc) | gameicons_lorc_arrow-flights.svg |
+| arrow scope (lorc) | gameicons_lorc_arrow-scope.svg |
+| arrowed (lorc) | gameicons_lorc_arrowed.svg |
+| arrowhead (lorc) | gameicons_lorc_arrowhead.svg |
+| arrows shield (lorc) | gameicons_lorc_arrows-shield.svg |
+| arson (lorc) | gameicons_lorc_arson.svg |
+| artificial hive (lorc) | gameicons_lorc_artificial-hive.svg |
+| assassin pocket (lorc) | gameicons_lorc_assassin-pocket.svg |
+| at sea (lorc) | gameicons_lorc_at-sea.svg |
+| atomic slashes (lorc) | gameicons_lorc_atomic-slashes.svg |
+| aubergine (lorc) | gameicons_lorc_aubergine.svg |
+| aura (lorc) | gameicons_lorc_aura.svg |
+| auto repair (lorc) | gameicons_lorc_auto-repair.svg |
+| autogun (lorc) | gameicons_lorc_autogun.svg |
+| automatic sas (lorc) | gameicons_lorc_automatic-sas.svg |
+| awareness (lorc) | gameicons_lorc_awareness.svg |
+| axe in stump (lorc) | gameicons_lorc_axe-in-stump.svg |
+| axe swing (lorc) | gameicons_lorc_axe-swing.svg |
+| back forth (lorc) | gameicons_lorc_back-forth.svg |
+| back pain (lorc) | gameicons_lorc_back-pain.svg |
+| backbone shell (lorc) | gameicons_lorc_backbone-shell.svg |
+| backstab (lorc) | gameicons_lorc_backstab.svg |
+| backup (lorc) | gameicons_lorc_backup.svg |
+| ball glow (lorc) | gameicons_lorc_ball-glow.svg |
+| ball heart (lorc) | gameicons_lorc_ball-heart.svg |
+| balloons (lorc) | gameicons_lorc_balloons.svg |
+| bandage roll (lorc) | gameicons_lorc_bandage-roll.svg |
+| bandaged (lorc) | gameicons_lorc_bandaged.svg |
+| barbed arrow (lorc) | gameicons_lorc_barbed-arrow.svg |
+| barbed coil (lorc) | gameicons_lorc_barbed-coil.svg |
+| barbed nails (lorc) | gameicons_lorc_barbed-nails.svg |
+| barbed spear (lorc) | gameicons_lorc_barbed-spear.svg |
+| barbed star (lorc) | gameicons_lorc_barbed-star.svg |
+| barbed sun (lorc) | gameicons_lorc_barbed-sun.svg |
+| barbed wire (lorc) | gameicons_lorc_barbed-wire.svg |
+| barbute (lorc) | gameicons_lorc_barbute.svg |
+| barefoot (lorc) | gameicons_lorc_barefoot.svg |
+| bat blade (lorc) | gameicons_lorc_bat-blade.svg |
+| bat wing (lorc) | gameicons_lorc_bat-wing.svg |
+| battered axe (lorc) | gameicons_lorc_battered-axe.svg |
+| batteries (lorc) | gameicons_lorc_batteries.svg |
+| battle axe (lorc) | gameicons_lorc_battle-axe.svg |
+| battle gear (lorc) | gameicons_lorc_battle-gear.svg |
+| battle tank (lorc) | gameicons_lorc_battle-tank.svg |
+| batwing emblem (lorc) | gameicons_lorc_batwing-emblem.svg |
+| beam wake (lorc) | gameicons_lorc_beam-wake.svg |
+| beams aura (lorc) | gameicons_lorc_beams-aura.svg |
+| beanstalk (lorc) | gameicons_lorc_beanstalk.svg |
+| beard (lorc) | gameicons_lorc_beard.svg |
+| beast eye (lorc) | gameicons_lorc_beast-eye.svg |
+| bee (lorc) | gameicons_lorc_bee.svg |
+| beech (lorc) | gameicons_lorc_beech.svg |
+| beer stein (lorc) | gameicons_lorc_beer-stein.svg |
+| beetle shell (lorc) | gameicons_lorc_beetle-shell.svg |
+| behold (lorc) | gameicons_lorc_behold.svg |
+| bell shield (lorc) | gameicons_lorc_bell-shield.svg |
+| belt buckles (lorc) | gameicons_lorc_belt-buckles.svg |
+| bestial fangs (lorc) | gameicons_lorc_bestial-fangs.svg |
+| beveled star (lorc) | gameicons_lorc_beveled-star.svg |
+| big wave (lorc) | gameicons_lorc_big-wave.svg |
+| biohazard (lorc) | gameicons_lorc_biohazard.svg |
+| bird claw (lorc) | gameicons_lorc_bird-claw.svg |
+| bird limb (lorc) | gameicons_lorc_bird-limb.svg |
 | garlic-chive | garlic-chive.svg |
 | garlic | garlic.svg |
 | generic-apple | generic-apple.svg |
